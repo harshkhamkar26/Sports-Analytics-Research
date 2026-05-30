@@ -1,2 +1,14 @@
-# Sports-Analytics-Research
-Exploring Sports Analytics, Machine Learning, and Data-Driven Performance Analysis through research, dashboards, and predictive modeling.
+# Sports Analytics Research
+
+This repository contains research ideas, datasets, dashboards, machine learning projects, and analytics work related to sports.
+
+## Areas of Interest
+
+- Football Analytics
+- Basketball Analytics
+- Performance Analysis
+- Predictive Modeling
+- Data Visualization
+- AI in Sports
+
+Currently building the foundation.
