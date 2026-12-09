@@ -1,0 +1,141 @@
+{
+  "mean_pi_inn1": 32.58,
+  "mean_pi_inn2": 34.3,
+  "distribution": [
+    {
+      "innings": 1,
+      "pressure_label": "Low",
+      "deliveries": 61153,
+      "pct": 39.9
+    },
+    {
+      "innings": 1,
+      "pressure_label": "Medium",
+      "deliveries": 64897,
+      "pct": 42.35
+    },
+    {
+      "innings": 1,
+      "pressure_label": "High",
+      "deliveries": 24261,
+      "pct": 15.83
+    },
+    {
+      "innings": 1,
+      "pressure_label": "Extreme",
+      "deliveries": 2943,
+      "pct": 1.92
+    },
+    {
+      "innings": 2,
+      "pressure_label": "Low",
+      "deliveries": 56097,
+      "pct": 39.42
+    },
+    {
+      "innings": 2,
+      "pressure_label": "Medium",
+      "deliveries": 57552,
+      "pct": 40.44
+    },
+    {
+      "innings": 2,
+      "pressure_label": "High",
+      "deliveries": 21632,
+      "pct": 15.2
+    },
+    {
+      "innings": 2,
+      "pressure_label": "Extreme",
+      "deliveries": 7022,
+      "pct": 4.93
+    }
+  ],
+  "empirical_outcomes": [
+    {
+      "pressure_label": "Low",
+      "deliveries": 117250,
+      "run_rate": 8.474,
+      "wicket_pct_per_ball": 4.168,
+      "dot_pct": 36.556
+    },
+    {
+      "pressure_label": "Medium",
+      "deliveries": 122449,
+      "run_rate": 8.449,
+      "wicket_pct_per_ball": 5.045,
+      "dot_pct": 34.714
+    },
+    {
+      "pressure_label": "High",
+      "deliveries": 45893,
+      "run_rate": 8.723,
+      "wicket_pct_per_ball": 7.034,
+      "dot_pct": 33.818
+    },
+    {
+      "pressure_label": "Extreme",
+      "deliveries": 9965,
+      "run_rate": 7.426,
+      "wicket_pct_per_ball": 9.666,
+      "dot_pct": 42.601
+    }
+  ],
+  "sensitivity": [
+    {
+      "scheme": "Baseline",
+      "eligible_batters": 53,
+      "batter_spearman_rho": 1.0,
+      "batter_kendall_tau": 1.0,
+      "batter_top10_overlap": 10,
+      "eligible_bowlers": 67,
+      "bowler_spearman_rho": 1.0,
+      "bowler_kendall_tau": 1.0,
+      "bowler_top10_overlap": 10
+    },
+    {
+      "scheme": "Pace_RRR_Heavy",
+      "eligible_batters": 53,
+      "batter_spearman_rho": 0.9586,
+      "batter_kendall_tau": 0.8491,
+      "batter_top10_overlap": 9,
+      "eligible_bowlers": 67,
+      "bowler_spearman_rho": 0.9444,
+      "bowler_kendall_tau": 0.8064,
+      "bowler_top10_overlap": 7
+    },
+    {
+      "scheme": "Wicket_Heavy",
+      "eligible_batters": 53,
+      "batter_spearman_rho": 0.9374,
+      "batter_kendall_tau": 0.8041,
+      "batter_top10_overlap": 8,
+      "eligible_bowlers": 67,
+      "bowler_spearman_rho": 0.9665,
+      "bowler_kendall_tau": 0.8399,
+      "bowler_top10_overlap": 8
+    },
+    {
+      "scheme": "Momentum_Heavy",
+      "eligible_batters": 53,
+      "batter_spearman_rho": 0.8777,
+      "batter_kendall_tau": 0.7034,
+      "batter_top10_overlap": 8,
+      "eligible_bowlers": 67,
+      "bowler_spearman_rho": 0.9303,
+      "bowler_kendall_tau": 0.7817,
+      "bowler_top10_overlap": 6
+    },
+    {
+      "scheme": "Crunch_Stage_Heavy",
+      "eligible_batters": 53,
+      "batter_spearman_rho": 0.9177,
+      "batter_kendall_tau": 0.7678,
+      "batter_top10_overlap": 7,
+      "eligible_bowlers": 67,
+      "bowler_spearman_rho": 0.9582,
+      "bowler_kendall_tau": 0.8263,
+      "bowler_top10_overlap": 8
+    }
+  ]
+}

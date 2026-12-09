@@ -1,0 +1,64 @@
+// ============================================================================
+// DAX Measures for Pressure-Based IPL Performance Analytics (Power BI)
+// ============================================================================
+
+// --- Overview Measures ---
+Total Matches = DISTINCTCOUNT(dim_matches[match_id])
+Avg 1st Innings Score = AVERAGE(dim_matches[innings1_runs])
+Avg Match Pressure Index = AVERAGE(dim_matches[avg_pressure_index])
+Overview Run Rate = DIVIDE(SUM(fact_overview_rollups[runs]) * 6, SUM(fact_overview_rollups[legal_balls]), 0)
+Overview Wicket Pct = DIVIDE(SUM(fact_overview_rollups[wickets]) * 100, SUM(fact_overview_rollups[legal_balls]), 0)
+
+// --- Batter Situational Measures (respects Season, Team, Player, Venue, Phase slicers) ---
+Batter Runs = SUM(fact_batter_situational[runs])
+Batter Balls = SUM(fact_batter_situational[balls])
+Batter Outs = SUM(fact_batter_situational[outs])
+Batter Strike Rate = DIVIDE([Batter Runs] * 100, [Batter Balls], 0)
+Batter Average = DIVIDE([Batter Runs], [Batter Outs], [Batter Runs])
+Batter Dot Pct = DIVIDE(SUM(fact_batter_situational[dots]) * 100, [Batter Balls], 0)
+Batter Boundary Pct = DIVIDE(SUM(fact_batter_situational[boundaries]) * 100, [Batter Balls], 0)
+
+Batter Low Pressure SR =
+CALCULATE([Batter Strike Rate], fact_batter_situational[pressure_regime] = "Low/Medium")
+
+Batter High Pressure SR =
+CALCULATE([Batter Strike Rate], fact_batter_situational[pressure_regime] = "High/Extreme")
+
+Batter High Pressure Balls =
+CALCULATE([Batter Balls], fact_batter_situational[pressure_regime] = "High/Extreme")
+
+Batter Clutch SR Diff =
+IF(
+    [Batter High Pressure Balls] >= 30,
+    [Batter High Pressure SR] - [Batter Low Pressure SR],
+    BLANK()
+)
+
+// --- Bowler Situational Measures ---
+Bowler Runs Conceded = SUM(fact_bowler_situational[runs_conceded])
+Bowler Legal Balls = SUM(fact_bowler_situational[legal_balls])
+Bowler Wickets = SUM(fact_bowler_situational[wickets])
+Bowler Economy = DIVIDE([Bowler Runs Conceded] * 6, [Bowler Legal Balls], 0)
+Bowler Dot Pct = DIVIDE(SUM(fact_bowler_situational[dots]) * 100, [Bowler Legal Balls], 0)
+Bowler Wicket Rate Pct = DIVIDE([Bowler Wickets] * 100, [Bowler Legal Balls], 0)
+
+Bowler Low Pressure Econ =
+CALCULATE([Bowler Economy], fact_bowler_situational[pressure_regime] = "Low/Medium")
+
+Bowler High Pressure Econ =
+CALCULATE([Bowler Economy], fact_bowler_situational[pressure_regime] = "High/Extreme")
+
+Bowler High Pressure Balls =
+CALCULATE([Bowler Legal Balls], fact_bowler_situational[pressure_regime] = "High/Extreme")
+
+Bowler Clutch Econ Diff =
+IF(
+    [Bowler High Pressure Balls] >= 30,
+    [Bowler High Pressure Econ] - [Bowler Low Pressure Econ],
+    BLANK()
+)
+
+// --- Match Turning Points Measures ---
+Chasing Win Prob Pct = AVERAGE(fact_turning_points_top50[team2_win_prob]) * 100
+Delivery Pressure Index = AVERAGE(fact_turning_points_top50[pressure_index])
+Max Ball WP Swing Pct = MAX(fact_turning_points_top50[abs_wp_swing]) * 100

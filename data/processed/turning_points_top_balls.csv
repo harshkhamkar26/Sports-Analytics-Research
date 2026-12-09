@@ -1,0 +1,201 @@
+match_id,date,season,venue,innings,over_display,legal_ball_in_over,batting_team,bowling_team,batter,bowler,runs_total,is_wicket,wicket_kind,pressure_index,team2_win_prob,wp_swing,abs_wp_swing
+1527688,2026-04-09,2026,"Eden Gardens, Kolkata",2,20,6,Lucknow Super Giants,Kolkata Knight Riders,MD Choudhary,VG Arora,1,0,,40.38,0.8996579333700939,0.8522820067278352,0.8522820067278352
+1216536,2020-10-29,2020,Dubai International Cricket Stadium,2,20,6,Chennai Super Kings,Kolkata Knight Riders,RA Jadeja,KL Nagarkoti,6,0,,24.13,0.9711204677249152,0.8363700878987097,0.8363700878987097
+1136561,2018-04-07,2018,"Wankhede Stadium, Mumbai",2,20,5,Chennai Super Kings,Mumbai Indians,KM Jadhav,Mustafizur Rahman,4,0,,45.01,0.8684182943739881,0.7912330955836226,0.7912330955836226
+1473489,2025-05-03,2025,"M Chinnaswamy Stadium, Bengaluru",2,20,4,Chennai Super Kings,Royal Challengers Bengaluru,S Dube,Yash Dayal,1,0,,44.46,0.7728737122660045,0.7497671171539702,0.7497671171539702
+1082608,2017-04-17,2017,"Arun Jaitley Stadium, Delhi",2,20,5,Kolkata Knight Riders,Delhi Capitals,MK Pandey,A Mishra,2,0,,33.11,0.8644721112850183,0.7410493367318439,0.7410493367318439
+1254111,2021-09-21,2021,Dubai International Cricket Stadium,2,20,6,Punjab Kings,Rajasthan Royals,FA Allen,Kartik Tyagi,0,0,,71.41,0.2038317367887003,-0.7400480362985824,0.7400480362985824
+1527687,2026-04-08,2026,"Arun Jaitley Stadium, Delhi",2,20,5,Delhi Capitals,Gujarat Titans,DA Miller,M Prasidh Krishna,0,0,,35.73,0.9000318354033171,0.6998926950375065,0.6998926950375065
+1136603,2018-05-11,2018,"Sawai Mansingh Stadium, Jaipur",2,20,5,Rajasthan Royals,Chennai Super Kings,JC Buttler,DJ Bravo,2,0,,31.23,0.9114135940638028,0.6885634026539839,0.6885634026539839
+1304112,2022-05-18,2022,"Dr DY Patil Sports Academy, Navi Mumbai",2,20,6,Kolkata Knight Riders,Lucknow Super Giants,UT Yadav,MP Stoinis,0,1,bowled,76.41,0.1590504873283364,-0.6829627428290348,0.6829627428290348
+548327,2012-04-17,2012,"M Chinnaswamy Stadium, Bengaluru",2,20,5,Royal Challengers Bengaluru,Pune Warriors,AB de Villiers,A Nehra,1,0,,43.92,0.7472056023090585,0.6505254778141041,0.6505254778141041
+1426274,2024-04-21,2024,"Eden Gardens, Kolkata",2,20,6,Royal Challengers Bengaluru,Kolkata Knight Riders,LH Ferguson,MA Starc,1,1,run out,86.73,0.0558092008680354,-0.6414394196933468,0.6414394196933468
+1254084,2021-05-01,2021,"Arun Jaitley Stadium, Delhi",2,20,6,Mumbai Indians,Chennai Super Kings,KA Pollard,L Ngidi,2,0,,53.02,0.6739988639335747,0.641246375469379,0.641246375469379
+548345,2012-04-29,2012,"Arun Jaitley Stadium, Delhi",2,20,5,Rajasthan Royals,Delhi Capitals,AM Rahane,UT Yadav,2,0,,46.79,0.8870832418048878,0.6110854376148762,0.6110854376148762
+1426274,2024-04-21,2024,"Eden Gardens, Kolkata",2,20,5,Royal Challengers Bengaluru,Kolkata Knight Riders,KV Sharma,MA Starc,0,1,caught and bowled,51.87,0.6972486205613823,0.6109288454047032,0.6109288454047032
+1178399,2019-04-10,2019,"Wankhede Stadium, Mumbai",2,20,1,Mumbai Indians,Punjab Kings,KA Pollard,AS Rajpoot,4,0,,37.89,0.8758150449969673,0.6002227379111137,0.6002227379111137
+1082592,2017-04-06,2017,"Maharashtra Cricket Association Stadium, Pune",2,20,5,Rising Pune Supergiant,Mumbai Indians,SPD Smith,KA Pollard,6,0,,43.16,0.8737398355714261,0.5976256779885118,0.5976256779885118
+336036,2008-05-26,2008,"Sawai Mansingh Stadium, Jaipur",2,20,4,Rajasthan Royals,Mumbai Indians,Niraj Patel,CRD Fernando,1,0,,42.7,0.6823244070667217,0.5677567856296267,0.5677567856296267
+729299,2014-04-24,2014,Sharjah Cricket Stadium,2,20,5,Royal Challengers Bengaluru,Kolkata Knight Riders,JA Morkel,R Vinay Kumar,2,0,,68.39,0.1005878435082614,-0.5605092824278509,0.5605092824278509
+1473493,2025-05-06,2025,"Wankhede Stadium, Mumbai",2,19,0,Gujarat Titans,Mumbai Indians,G Coetzee,DL Chahar,2,0,,41.32,0.7607864013080056,0.5593277003586286,0.5593277003586286
+980977,2016-05-09,2016,"Punjab Cricket Association IS Bindra Stadium, Mohali",2,20,4,Punjab Kings,Royal Challengers Bengaluru,MP Stoinis,CJ Jordan,0,0,,46.48,0.7622238169619809,0.5547663119835509,0.5547663119835509
+829791,2015-05-09,2015,"Eden Gardens, Kolkata",2,20,4,Kolkata Knight Riders,Punjab Kings,PP Chawla,Anureet Singh,0,1,caught,40.99,0.9348709470582824,0.5514530041996277,0.5514530041996277
+1136565,2018-04-10,2018,MA Chidambaram Stadium,2,20,1,Chennai Super Kings,Kolkata Knight Riders,DJ Bravo,R Vinay Kumar,2,0,,37.89,0.8578755193904679,0.5505020508271465,0.5505020508271465
+1426265,2024-04-13,2024,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",2,20,4,Rajasthan Royals,Punjab Kings,SO Hetmyer,Arshdeep Singh,2,0,,47.45,0.6805896839453871,0.5453257284354073,0.5453257284354073
+598029,2013-04-24,2013,"Eden Gardens, Kolkata",2,20,4,Mumbai Indians,Kolkata Knight Riders,Harbhajan Singh,R Bhatia,1,0,,25.83,0.9091205330222756,0.5379803903081217,0.5379803903081217
+548327,2012-04-17,2012,"M Chinnaswamy Stadium, Bengaluru",2,20,6,Royal Challengers Bengaluru,Pune Warriors,SS Tiwary,A Nehra,6,0,,60.16,0.2150418056910286,-0.5321637966180299,0.5321637966180299
+392228,2009-05-16,2009,"Wanderers Stadium, Johannesburg",2,20,6,Deccan Chargers,Kolkata Knight Riders,RG Sharma,Mashrafe Mortaza,6,0,,22.26,0.9501524038500702,0.527300324579485,0.527300324579485
+1254064,2021-04-15,2021,"Wankhede Stadium, Mumbai",2,20,3,Rajasthan Royals,Delhi Capitals,CH Morris,TK Curran,0,0,,36.85,0.7883907333422242,0.5205231162363155,0.5205231162363155
+980977,2016-05-09,2016,"Punjab Cricket Association IS Bindra Stadium, Mohali",2,20,5,Punjab Kings,Royal Challengers Bengaluru,MP Stoinis,CJ Jordan,2,0,,64.76,0.2418918481287635,-0.5203319688332174,0.5203319688332174
+981003,2016-05-20,2016,"Shaheed Veer Narayan Singh International Stadium, Raipur",2,20,6,Delhi Capitals,Sunrisers Hyderabad,KK Nair,B Kumar,4,0,,49.2,0.6920979119696343,0.5197534834970943,0.5197534834970943
+598026,2013-04-22,2013,MA Chidambaram Stadium,2,20,4,Chennai Super Kings,Rajasthan Royals,DJ Bravo,SR Watson,2,0,,31.74,0.8980744621662875,0.506876779331744,0.506876779331744
+336035,2008-05-25,2008,"Eden Gardens, Kolkata",2,20,4,Kolkata Knight Riders,Punjab Kings,SC Ganguly,IK Pathan,1,0,,35.55,0.937213713017804,0.5035039004813895,0.5035039004813895
+548367,2012-05-14,2012,"M Chinnaswamy Stadium, Bengaluru",2,20,3,Mumbai Indians,Royal Challengers Bengaluru,KA Pollard,CH Gayle,4,0,,42.28,0.6881600880832798,0.5003228225926083,0.5003228225926083
+1473489,2025-05-03,2025,"M Chinnaswamy Stadium, Bengaluru",2,20,6,Chennai Super Kings,Royal Challengers Bengaluru,S Dube,Yash Dayal,1,0,,63.66,0.060643233784492,-0.4968333828962703,0.4968333828962703
+1304112,2022-05-18,2022,"Dr DY Patil Sports Academy, Navi Mumbai",2,20,4,Kolkata Knight Riders,Lucknow Super Giants,RK Singh,MP Stoinis,2,0,,41.47,0.7935730681309859,0.49056579008215045,0.49056579008215045
+335990,2008-04-24,2008,"Rajiv Gandhi International Stadium, Uppal",2,20,5,Rajasthan Royals,Deccan Chargers,SK Warne,A Symonds,6,0,,56.11,0.5611413622656819,0.4892032981032808,0.4892032981032808
+1304075,2022-04-17,2022,"Maharashtra Cricket Association Stadium, Pune",2,20,5,Gujarat Titans,Chennai Super Kings,DA Miller,CJ Jordan,2,0,,38.55,0.8141372205223981,0.4851569989741155,0.4851569989741155
+1216536,2020-10-29,2020,Dubai International Cricket Stadium,2,20,5,Chennai Super Kings,Kolkata Knight Riders,RA Jadeja,KL Nagarkoti,6,0,,64.76,0.1347503798262055,-0.4822877555114836,0.4822877555114836
+1529297,2026-05-10,2026,"Shaheed Veer Narayan Singh International Stadium, Raipur",2,20,5,Royal Challengers Bengaluru,Mumbai Indians,B Kumar,RA Bawa,1,0,,56.19,0.515128032487509,0.48081543340012695,0.48081543340012695
+598012,2013-04-13,2013,MA Chidambaram Stadium,2,20,3,Chennai Super Kings,Royal Challengers Bengaluru,RA Jadeja,RP Singh,1,0,,42.7,0.6855757633975331,0.47333472858316383,0.47333472858316383
+1254061,2021-04-12,2021,"Wankhede Stadium, Mumbai",2,20,6,Rajasthan Royals,Punjab Kings,SV Samson,Arshdeep Singh,0,1,caught,74.73,0.0068717007423176,-0.4660007689941129,0.4660007689941129
+1473473,2025-04-19,2025,"Sawai Mansingh Stadium, Jaipur",2,20,5,Rajasthan Royals,Lucknow Super Giants,SB Dubey,Avesh Khan,2,0,,71.2,0.2113269672286405,-0.4506872599716346,0.4506872599716346
+734003,2014-05-13,2014,"JSCA International Stadium Complex, Ranchi",2,20,3,Chennai Super Kings,Rajasthan Royals,MS Dhoni,JP Faulkner,2,0,,31.51,0.8442501085542411,0.449965612344076,0.449965612344076
+336033,2008-05-24,2008,MA Chidambaram Stadium,2,19,5,Chennai Super Kings,Rajasthan Royals,JA Morkel,MM Patel,2,0,,50.2,0.6023670162423485,0.44976338881242695,0.44976338881242695
+392186,2009-04-21,2009,"Kingsmead, Durban",2,1,1,Kolkata Knight Riders,Punjab Kings,BB McCullum,IK Pathan,0,0,,22.17,0.9213929910163802,0.44261474795149985,0.44261474795149985
+1535464,2026-05-29,2026,"Maharaja Yadavindra Singh International Cricket Stadium, New Chandigarh",1,3,5,Rajasthan Royals,Gujarat Titans,V Suryavanshi,Mohammed Siraj,4,0,,28.23,0.3146145939826965,-0.43752884864807134,0.43752884864807134
+1082650,2017-05-21,2017,"Rajiv Gandhi International Stadium, Uppal",2,20,4,Rising Pune Supergiant,Mumbai Indians,Washington Sundar,MG Johnson,1,0,,71.55,0.2957763909375694,-0.4326054565265745,0.4326054565265745
+1529269,2026-04-18,2026,"M Chinnaswamy Stadium, Bengaluru",2,20,4,Delhi Capitals,Royal Challengers Bengaluru,DA Miller,R Shepherd,6,0,,56.15,0.5545511890058684,0.4294451487502209,0.4294451487502209
+1529269,2026-04-18,2026,"M Chinnaswamy Stadium, Bengaluru",2,20,5,Delhi Capitals,Royal Challengers Bengaluru,DA Miller,R Shepherd,4,0,,22.76,0.9836908182318652,0.4291396292259968,0.4291396292259968
+336036,2008-05-26,2008,"Sawai Mansingh Stadium, Jaipur",2,20,6,Rajasthan Royals,Mumbai Indians,Niraj Patel,CRD Fernando,2,0,,50.26,0.515758394700246,0.42757818244274015,0.42757818244274015
+548318,2012-04-12,2012,MA Chidambaram Stadium,2,20,3,Chennai Super Kings,Royal Challengers Bengaluru,DJ Bravo,R Vinay Kumar,6,0,,52.86,0.5072708057273555,0.42500056934056507,0.42500056934056507
+1527688,2026-04-09,2026,"Eden Gardens, Kolkata",2,20,3,Lucknow Super Giants,Kolkata Knight Riders,MD Choudhary,VG Arora,0,0,,55.88,0.6204904149602403,0.4239093207359278,0.4239093207359278
+598030,2013-04-25,2013,MA Chidambaram Stadium,2,20,3,Chennai Super Kings,Sunrisers Hyderabad,MS Dhoni,A Ashish Reddy,4,0,,52.92,0.617681580532567,0.42245921604629205,0.42245921604629205
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,17,1,Kolkata Knight Riders,Royal Challengers Bengaluru,G Gambhir,HV Patel,1,0,,28.14,0.7123234570026398,0.4222382605075837,0.4222382605075837
+336036,2008-05-26,2008,"Sawai Mansingh Stadium, Jaipur",2,20,0,Rajasthan Royals,Mumbai Indians,Niraj Patel,CRD Fernando,1,0,,62.72,0.0881802122575058,-0.42008444976965287,0.42008444976965287
+548318,2012-04-12,2012,MA Chidambaram Stadium,2,20,4,Chennai Super Kings,Royal Challengers Bengaluru,DJ Bravo,R Vinay Kumar,0,0,,25.83,0.9245702644886395,0.41729945876128405,0.41729945876128405
+1178397,2019-04-08,2019,"Punjab Cricket Association IS Bindra Stadium, Mohali",2,20,5,Punjab Kings,Sunrisers Hyderabad,KL Rahul,Mohammad Nabi,2,0,,23.11,0.9083486660732129,0.41326563805460714,0.41326563805460714
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,20,1,Kolkata Knight Riders,Royal Challengers Bengaluru,YK Pathan,R Vinay Kumar,1,0,,29.87,0.6138693392276764,0.4114132821559906,0.4114132821559906
+1254061,2021-04-12,2021,"Wankhede Stadium, Mumbai",2,20,5,Rajasthan Royals,Punjab Kings,SV Samson,Arshdeep Singh,0,0,,64.88,0.4728724697364305,0.4109653872388119,0.4109653872388119
+597999,2013-04-04,2013,"M Chinnaswamy Stadium, Bengaluru",2,20,4,Mumbai Indians,Royal Challengers Bengaluru,Harbhajan Singh,R Vinay Kumar,1,0,,69.36,0.0884359295989454,-0.4094040668115741,0.4094040668115741
+733995,2014-05-10,2014,"Wankhede Stadium, Mumbai",2,20,3,Chennai Super Kings,Mumbai Indians,MS Dhoni,KA Pollard,4,0,,30.15,0.9600764741266375,0.40605650609372435,0.40605650609372435
+1527687,2026-04-08,2026,"Arun Jaitley Stadium, Delhi",2,20,3,Delhi Capitals,Gujarat Titans,Kuldeep Yadav,M Prasidh Krishna,1,0,,64.15,0.3749909179665633,-0.4059368962877314,0.4059368962877314
+1237178,2020-11-06,2020,"Sheikh Zayed Stadium, Abu Dhabi",2,14,6,Sunrisers Hyderabad,Royal Challengers Bengaluru,KS Williamson,Washington Sundar,2,0,,42.45,0.6393151156491561,0.3983195447098226,0.3983195447098226
+1216509,2020-10-17,2020,Sharjah Cricket Stadium,2,20,4,Delhi Capitals,Chennai Super Kings,AR Patel,RA Jadeja,2,0,,26.77,0.9313926621668476,0.3947677416437738,0.3947677416437738
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,15,1,Kolkata Knight Riders,Royal Challengers Bengaluru,JH Kallis,Z Khan,4,0,,14.6,0.3510093688964844,-0.3906571567058563,0.3906571567058563
+1304057,2022-04-03,2022,"Brabourne Stadium, Mumbai",1,3,5,Punjab Kings,Chennai Super Kings,LS Livingstone,Mukesh Choudhary,0,0,,29.54,0.486816942691803,-0.39037584513425827,0.39037584513425827
+501267,2011-05-22,2011,"Eden Gardens, Kolkata",2,20,6,Mumbai Indians,Kolkata Knight Riders,AT Rayudu,L Balaji,6,0,,63.66,0.0311163201694929,-0.3901446899265137,0.3901446899265137
+1082641,2017-05-11,2017,"Wankhede Stadium, Mumbai",2,20,3,Mumbai Indians,Punjab Kings,KA Pollard,MM Sharma,0,0,,56.65,0.5531646952523437,0.3888729025187051,0.3888729025187051
+336009,2008-05-08,2008,"Arun Jaitley Stadium, Delhi",2,20,0,Chennai Super Kings,Delhi Capitals,MS Gony,Shoaib Malik,1,0,,48.38,0.5603335779966128,0.38792278158406907,0.38792278158406907
+1312197,2022-05-24,2022,"Eden Gardens, Kolkata",2,20,2,Gujarat Titans,Rajasthan Royals,DA Miller,M Prasidh Krishna,6,0,,44.87,0.7121971610545641,0.38769497096194,0.38769497096194
+1082640,2017-05-10,2017,"Green Park, Kanpur",2,20,4,Delhi Capitals,Gujarat Lions,A Mishra,Basil Thampi,4,0,,44.02,0.7484493557618501,0.3844069737716777,0.3844069737716777
+1422121,2024-03-23,2024,"Eden Gardens, Kolkata",2,20,6,Sunrisers Hyderabad,Kolkata Knight Riders,PJ Cummins,Harshit Rana,0,0,,78.29,0.0025449870884163,-0.38354529473766064,0.38354529473766064
+1304076,2022-04-18,2022,"Brabourne Stadium, Mumbai",2,20,3,Kolkata Knight Riders,Rajasthan Royals,CV Varun,OC McCoy,1,0,,70.81,0.1988855125311901,-0.3818580826959663,0.3818580826959663
+598001,2013-04-06,2013,"Arun Jaitley Stadium, Delhi",2,20,4,Delhi Capitals,Rajasthan Royals,IK Pathan,KK Cooper,1,0,,61.86,0.3563953720221258,-0.38180808624015694,0.38180808624015694
+1136567,2018-04-12,2018,"Rajiv Gandhi International Stadium, Uppal",2,20,0,Sunrisers Hyderabad,Mumbai Indians,DJ Hooda,BCJ Cutting,1,0,,48.8,0.5075592580996775,0.37751855878401797,0.37751855878401797
+981019,2016-05-29,2016,"M Chinnaswamy Stadium, Bengaluru",2,1,1,Royal Challengers Bengaluru,Sunrisers Hyderabad,CH Gayle,B Kumar,0,0,,33.96,0.1786794778952848,-0.3755037072052706,0.3755037072052706
+598071,2013-05-22,2013,"Arun Jaitley Stadium, Delhi",2,20,2,Rajasthan Royals,Sunrisers Hyderabad,BJ Hodge,DJG Sammy,6,0,,35.25,0.9010131404669488,0.37476257969768667,0.37476257969768667
+1082640,2017-05-10,2017,"Green Park, Kanpur",2,20,3,Delhi Capitals,Gujarat Lions,A Mishra,Basil Thampi,4,0,,60.8,0.3640423819901724,-0.37476149045591217,0.37476149045591217
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",2,1,1,Royal Challengers Bengaluru,Kolkata Knight Riders,TM Dilshan,YK Pathan,0,0,,27.38,0.2197481010659258,-0.37418536203069286,0.37418536203069286
+1422121,2024-03-23,2024,"Eden Gardens, Kolkata",2,20,1,Sunrisers Hyderabad,Kolkata Knight Riders,H Klaasen,Harshit Rana,6,0,,50.52,0.6846745046551499,0.3726954280499604,0.3726954280499604
+548366,2012-05-13,2012,"Punjab Cricket Association IS Bindra Stadium, Mohali",2,20,5,Punjab Kings,Deccan Chargers,Gurkeerat Singh,MS Gony,2,0,,39.12,0.8346338914004802,0.36739380809471706,0.36739380809471706
+1175362,2019-03-28,2019,"M Chinnaswamy Stadium, Bengaluru",2,20,2,Royal Challengers Bengaluru,Mumbai Indians,S Dube,SL Malinga,1,0,,54.45,0.593305433311144,0.36732005866741885,0.36732005866741885
+1136561,2018-04-07,2018,"Wankhede Stadium, Mumbai",2,19,6,Chennai Super Kings,Mumbai Indians,DJ Bravo,JJ Bumrah,0,1,caught,42.3,0.7803577822966892,0.36567936517489796,0.36567936517489796
+548366,2012-05-13,2012,"Punjab Cricket Association IS Bindra Stadium, Mohali",2,20,4,Punjab Kings,Deccan Chargers,Gurkeerat Singh,MS Gony,4,0,,60.99,0.4672400833057631,0.3653529852735359,0.3653529852735359
+980917,2016-04-16,2016,"Wankhede Stadium, Mumbai",2,20,4,Gujarat Lions,Mumbai Indians,DS Kulkarni,JJ Bumrah,1,0,,47.86,0.6350344821386478,0.3651643966015143,0.3651643966015143
+1359521,2023-05-04,2023,"Rajiv Gandhi International Stadium, Uppal",2,20,4,Sunrisers Hyderabad,Kolkata Knight Riders,M Markande,CV Varun,0,0,,79.44,0.1349841319593681,-0.3645032146947595,0.3645032146947595
+1216509,2020-10-17,2020,Sharjah Cricket Stadium,2,20,3,Delhi Capitals,Chennai Super Kings,AR Patel,RA Jadeja,6,0,,56.49,0.5366249205230738,0.36149090950117296,0.36149090950117296
+1178414,2019-04-21,2019,"M Chinnaswamy Stadium, Bengaluru",2,20,6,Chennai Super Kings,Royal Challengers Bengaluru,MS Dhoni,UT Yadav,0,1,run out,63.27,0.3649267863858684,0.3606808622620279,0.3606808622620279
+733999,2014-05-11,2014,"M Chinnaswamy Stadium, Bengaluru",2,18,6,Rajasthan Royals,Royal Challengers Bengaluru,SPD Smith,AB Dinda,0,0,,36.2,0.7468695262668188,0.3574620046898247,0.3574620046898247
+1254116,2021-10-13,2021,Sharjah Cricket Stadium,2,20,4,Kolkata Knight Riders,Delhi Capitals,SP Narine,R Ashwin,0,1,caught,70.46,0.300109744503323,-0.35706703027352443,0.35706703027352443
+392221,2009-05-12,2009,"SuperSport Park, Centurion",2,18,6,Royal Challengers Bengaluru,Kolkata Knight Riders,MV Boucher,I Sharma,2,0,,40.13,0.6807800485668569,0.3557185194236173,0.3557185194236173
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,18,2,Kolkata Knight Riders,Royal Challengers Bengaluru,G Gambhir,R Vinay Kumar,1,0,,22.6,0.6670920252799988,0.3548219799995423,0.3548219799995423
+1529301,2026-05-14,2026,"Himachal Pradesh Cricket Association Stadium, Dharamsala",2,20,5,Mumbai Indians,Punjab Kings,Tilak Varma,XC Bartlett,6,0,,23.11,0.9836089377173378,0.3547454406589935,0.3547454406589935
+1254098,2021-09-26,2021,"Sheikh Zayed Stadium, Abu Dhabi",2,19,5,Chennai Super Kings,Kolkata Knight Riders,RA Jadeja,M Prasidh Krishna,4,0,,42.26,0.6293507670555479,0.3540295805306332,0.3540295805306332
+501198,2011-04-08,2011,MA Chidambaram Stadium,2,20,3,Kolkata Knight Riders,Chennai Super Kings,Iqbal Abdulla,TG Southee,2,0,,58.77,0.3803279993097263,-0.3540174782819786,0.3540174782819786
+419159,2010-04-18,2010,"Himachal Pradesh Cricket Association Stadium, Dharamsala",2,20,4,Chennai Super Kings,Punjab Kings,MS Dhoni,IK Pathan,6,0,,25.78,0.9359851636693302,0.35215153793523646,0.35215153793523646
+1136585,2018-04-26,2018,"Rajiv Gandhi International Stadium, Uppal",2,15,2,Punjab Kings,Sunrisers Hyderabad,AJ Finch,Shakib Al Hasan,0,1,caught,35.32,0.7972070318070836,0.35176729721814826,0.35176729721814826
+1178400,2019-04-11,2019,"Sawai Mansingh Stadium, Jaipur",2,20,4,Chennai Super Kings,Rajasthan Royals,MJ Santner,BA Stokes,2,0,,71.05,0.1699662438269111,-0.3513242943402561,0.3513242943402561
+829805,2015-05-14,2015,"Wankhede Stadium, Mumbai",2,20,5,Kolkata Knight Riders,Mumbai Indians,PP Chawla,KA Pollard,0,0,,79.26,0.1044856963018216,-0.3509906626923675,0.3509906626923675
+1527687,2026-04-08,2026,"Arun Jaitley Stadium, Delhi",2,20,6,Delhi Capitals,Gujarat Titans,DA Miller,M Prasidh Krishna,0,1,run out,58.33,0.5498438461623385,-0.3501879892409786,0.3501879892409786
+336025,2008-05-18,2008,"Eden Gardens, Kolkata",2,1,0,Chennai Super Kings,Kolkata Knight Riders,PA Patel,Shoaib Akhtar,1,0,,18.86,0.9537864845380344,0.3481236320123233,0.3481236320123233
+1359521,2023-05-04,2023,"Rajiv Gandhi International Stadium, Uppal",2,19,5,Sunrisers Hyderabad,Kolkata Knight Riders,Abdul Samad,VG Arora,0,0,,43.82,0.7471223498713354,0.34781984586583653,0.34781984586583653
+1254101,2021-10-08,2021,Dubai International Cricket Stadium,2,20,5,Royal Challengers Bengaluru,Delhi Capitals,KS Bharat,Avesh Khan,2,0,,62.32,0.0431666824575843,-0.3458399806701576,0.3458399806701576
+1216523,2020-10-10,2020,"Sheikh Zayed Stadium, Abu Dhabi",2,20,1,Punjab Kings,Kolkata Knight Riders,GJ Maxwell,SP Narine,2,0,,62.01,0.3973156977931231,-0.34536940522485343,0.34536940522485343
+1175367,2019-03-31,2019,MA Chidambaram Stadium,2,20,2,Rajasthan Royals,Chennai Super Kings,S Gopal,DJ Bravo,0,0,,72.8,0.1932672484530951,-0.34519234004761434,0.34519234004761434
+734013,2014-05-18,2014,"JSCA International Stadium Complex, Ranchi",2,1,1,Royal Challengers Bengaluru,Chennai Super Kings,CH Gayle,MM Sharma,1,0,,20.26,0.7720890195977286,0.3443538101327018,0.3443538101327018
+1426277,2024-04-23,2024,MA Chidambaram Stadium,2,20,2,Lucknow Super Giants,Chennai Super Kings,MP Stoinis,Mustafizur Rahman,4,0,,48.05,0.7624576183124152,0.3442496112117359,0.3442496112117359
+1136584,2018-04-25,2018,"M Chinnaswamy Stadium, Bengaluru",2,20,3,Chennai Super Kings,Royal Challengers Bengaluru,DJ Bravo,CJ Anderson,1,0,,32.19,0.9234621114188176,0.3440485226430384,0.3440485226430384
+419107,2010-03-13,2010,"Brabourne Stadium, Mumbai",2,20,2,Rajasthan Royals,Mumbai Indians,A Uniyal,SL Malinga,0,1,bowled,63.5,0.3326821333479235,-0.34377541006246615,0.34377541006246615
+501245,2011-05-07,2011,"Eden Gardens, Kolkata",2,1,1,Kolkata Knight Riders,Chennai Super Kings,EJG Morgan,JA Morkel,0,0,,13.4,0.974400289949163,0.3437545976006827,0.3437545976006827
+1529289,2026-05-03,2026,"Narendra Modi Stadium, Ahmedabad",1,2,2,Punjab Kings,Gujarat Titans,P Simran Singh,K Rabada,4,0,,25.39,0.3309524655342102,-0.3432769179344177,0.3432769179344177
+598016,2013-04-16,2013,"Punjab Cricket Association IS Bindra Stadium, Mohali",2,20,3,Kolkata Knight Riders,Punjab Kings,SMSM Senanayake,P Kumar,1,0,,69.44,0.1926135810619803,-0.33989128597599677,0.33989128597599677
+419141,2010-04-05,2010,"Vidarbha Cricket Association Stadium, Jamtha, Nagpur",2,19,6,Deccan Chargers,Rajasthan Royals,RG Sharma,M Morkel,1,0,,38.73,0.7808449557483372,0.3394955066871889,0.3394955066871889
+1136620,2018-05-27,2018,"Wankhede Stadium, Mumbai",2,1,1,Chennai Super Kings,Sunrisers Hyderabad,SR Watson,B Kumar,0,0,,30.49,0.2657528016200807,-0.3387951162227843,0.3387951162227843
+1359516,2023-04-30,2023,"Wankhede Stadium, Mumbai",2,20,2,Mumbai Indians,Rajasthan Royals,TH David,JO Holder,6,0,,47.84,0.7898835750138674,0.3359937370310249,0.3359937370310249
+548334,2012-04-22,2012,"Wankhede Stadium, Mumbai",2,19,6,Punjab Kings,Mumbai Indians,SE Marsh,MM Patel,1,0,,32.41,0.8405711207741198,0.33540660672337896,0.33540660672337896
+336027,2008-05-20,2008,"Eden Gardens, Kolkata",1,12,1,Kolkata Knight Riders,Rajasthan Royals,DJ Hussey,YK Pathan,0,0,,31.86,0.7774751633405685,0.33526782691478735,0.33526782691478735
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,18,0,Kolkata Knight Riders,Royal Challengers Bengaluru,G Gambhir,R Vinay Kumar,1,0,,23.11,0.6695103645324707,0.3348489999771118,0.3348489999771118
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,17,3,Kolkata Knight Riders,Royal Challengers Bengaluru,G Gambhir,HV Patel,6,0,,26.21,0.717830628156662,0.3346156179904938,0.3346156179904938
+501268,2011-05-24,2011,"Wankhede Stadium, Mumbai",2,19,6,Chennai Super Kings,Royal Challengers Bengaluru,SK Raina,S Aravind,1,0,,44.81,0.7267113213111979,0.33419274056057047,0.33419274056057047
+1304048,2022-03-27,2022,"Brabourne Stadium, Mumbai",1,2,1,Mumbai Indians,Delhi Capitals,Ishan Kishan,KK Ahmed,1,0,,5.52,0.2837480902671814,-0.3337375521659851,0.3337375521659851
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,17,5,Kolkata Knight Riders,Royal Challengers Bengaluru,JH Kallis,HV Patel,6,0,,23.6,0.2936959266662597,-0.3325364291667939,0.3325364291667939
+829731,2015-04-18,2015,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",2,20,3,Sunrisers Hyderabad,Delhi Capitals,KV Sharma,NM Coulter-Nile,1,0,,70.48,0.2736506067555534,-0.33239803968047343,0.33239803968047343
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,18,3,Kolkata Knight Riders,Royal Challengers Bengaluru,JH Kallis,R Vinay Kumar,2,0,,22.89,0.3347483873367309,-0.3323436379432679,0.3323436379432679
+598016,2013-04-16,2013,"Punjab Cricket Association IS Bindra Stadium, Mohali",2,19,6,Kolkata Knight Riders,Punjab Kings,R Bhatia,P Awana,0,1,bowled,44.67,0.6381008994536111,0.33175293023666685,0.33175293023666685
+1175357,2019-03-24,2019,"Eden Gardens, Kolkata",2,20,3,Kolkata Knight Riders,Sunrisers Hyderabad,Shubman Gill,Shakib Al Hasan,0,0,,25.47,0.9447893018631034,0.3314825333942445,0.3314825333942445
+829789,2015-05-08,2015,MA Chidambaram Stadium,2,17,3,Mumbai Indians,Chennai Super Kings,AT Rayudu,A Nehra,2,0,,43.86,0.5672195517707872,0.3309463251762581,0.3309463251762581
+1082641,2017-05-11,2017,"Wankhede Stadium, Mumbai",2,20,4,Mumbai Indians,Punjab Kings,KA Pollard,MM Sharma,0,0,,72.09,0.2222681024029316,-0.3308965928494121,0.3308965928494121
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,14,6,Kolkata Knight Riders,Royal Challengers Bengaluru,G Gambhir,HV Patel,0,0,,12.01,0.7416665256023407,0.3308737576007843,0.3308737576007843
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,17,2,Kolkata Knight Riders,Royal Challengers Bengaluru,JH Kallis,HV Patel,1,0,,25.93,0.3832150101661682,-0.32910844683647156,0.32910844683647156
+1178396,2019-04-07,2019,"Sawai Mansingh Stadium, Jaipur",2,1,1,Kolkata Knight Riders,Rajasthan Royals,CA Lynn,DS Kulkarni,0,0,,20.47,0.8057512029495675,0.32902550543217246,0.32902550543217246
+597999,2013-04-04,2013,"M Chinnaswamy Stadium, Bengaluru",2,20,3,Mumbai Indians,Royal Challengers Bengaluru,AT Rayudu,R Vinay Kumar,0,1,bowled,56.87,0.4978399964105195,-0.3288649293423416,0.3288649293423416
+501198,2011-04-08,2011,MA Chidambaram Stadium,2,19,4,Kolkata Knight Riders,Chennai Super Kings,MK Tiwary,S Randiv,6,0,,44.23,0.6741761282605202,0.3284888720863588,0.3284888720863588
+336022,2008-05-17,2008,"Arun Jaitley Stadium, Delhi",2,1,1,Punjab Kings,Delhi Capitals,SE Marsh,GD McGrath,1,0,,31.03,0.5505611010810163,0.3278985925933149,0.3278985925933149
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,14,5,Kolkata Knight Riders,Royal Challengers Bengaluru,JH Kallis,HV Patel,1,0,,11.92,0.4107927680015564,-0.32757532596588135,0.32757532596588135
+1304048,2022-03-27,2022,"Brabourne Stadium, Mumbai",1,4,1,Mumbai Indians,Delhi Capitals,RG Sharma,AR Patel,1,0,,16.92,0.2945519685745239,-0.32740843296051025,0.32740843296051025
+392216,2009-05-09,2009,"Diamond Oval, Kimberley",2,19,5,Punjab Kings,Deccan Chargers,B Lee,RJ Harris,1,0,,39.46,0.7123549836005383,0.3271909994333905,0.3271909994333905
+1082608,2017-04-17,2017,"Arun Jaitley Stadium, Delhi",2,20,3,Kolkata Knight Riders,Delhi Capitals,SP Narine,A Mishra,1,0,,69.62,0.2517250263380418,-0.3260355806015152,0.3260355806015152
+734049,2014-06-01,2014,"M Chinnaswamy Stadium, Bengaluru",2,20,1,Kolkata Knight Riders,Punjab Kings,SP Narine,P Awana,0,0,,41.1,0.9076893838232092,0.32599653318956456,0.32599653318956456
+829771,2015-05-02,2015,"M Chinnaswamy Stadium, Bengaluru",2,10,4,Royal Challengers Bengaluru,Kolkata Knight Riders,Mandeep Singh,AD Russell,6,0,,18.45,0.9537528593331108,0.3257584204131245,0.3257584204131245
+501198,2011-04-08,2011,MA Chidambaram Stadium,2,20,5,Kolkata Knight Riders,Chennai Super Kings,Iqbal Abdulla,TG Southee,1,0,,79.11,0.1049707772255719,-0.3249269907675515,0.3249269907675515
+501213,2011-04-17,2011,"Dr DY Patil Sports Academy, Navi Mumbai",2,19,5,Delhi Capitals,Pune Warriors,Y Venugopal Rao,Yuvraj Singh,4,0,,39.61,0.6901872461988416,0.32393076198065746,0.32393076198065746
+336028,2008-05-21,2008,"Wankhede Stadium, Mumbai",2,20,1,Mumbai Indians,Punjab Kings,SD Chitnis,VRV Singh,4,0,,59.92,0.3453406936569148,0.32321272846093146,0.32321272846093146
+548323,2012-04-15,2012,"Eden Gardens, Kolkata",2,20,4,Kolkata Knight Riders,Punjab Kings,R Bhatia,Harmeet Singh,2,0,,76.86,0.1386541590589743,-0.3231184600886925,0.3231184600886925
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,14,2,Kolkata Knight Riders,Royal Challengers Bengaluru,G Gambhir,HV Patel,0,0,,10.41,0.7353098392486572,0.322519063949585,0.322519063949585
+1304062,2022-04-08,2022,"Brabourne Stadium, Mumbai",2,19,6,Gujarat Titans,Punjab Kings,DA Miller,K Rabada,1,0,,61.89,0.3381671687870598,-0.32198414739181186,0.32198414739181186
+1136581,2018-04-22,2018,"Sawai Mansingh Stadium, Jaipur",2,20,2,Rajasthan Royals,Mumbai Indians,K Gowtham,HH Pandya,4,0,,63.07,0.3471813206157374,-0.32141843436604084,0.32141843436604084
+1175368,2019-04-01,2019,"Punjab Cricket Association IS Bindra Stadium, Mohali",2,19,1,Delhi Capitals,Punjab Kings,GH Vihari,Mohammed Shami,0,0,,56.33,0.3603753683192994,-0.3210435974625909,0.3210435974625909
+336027,2008-05-20,2008,"Eden Gardens, Kolkata",1,12,4,Kolkata Knight Riders,Rajasthan Royals,DJ Hussey,YK Pathan,0,0,,29.01,0.7880278527736664,0.32096472382545477,0.32096472382545477
+1082597,2017-04-09,2017,"Wankhede Stadium, Mumbai",2,19,6,Mumbai Indians,Kolkata Knight Riders,HH Pandya,AS Rajpoot,1,0,,46.24,0.6173739169763726,0.32068133120391545,0.32068133120391545
+1175357,2019-03-24,2019,"Eden Gardens, Kolkata",2,19,6,Kolkata Knight Riders,Sunrisers Hyderabad,AD Russell,B Kumar,1,0,,44.79,0.6824405995724955,0.3190213838675859,0.3190213838675859
+1136578,2018-04-21,2018,"Eden Gardens, Kolkata",2,1,1,Punjab Kings,Kolkata Knight Riders,KL Rahul,Shivam Mavi,4,0,,27.53,0.575847791236958,0.31876222948463867,0.31876222948463867
+1426303,2024-05-15,2024,"Barsapara Cricket Stadium, Guwahati",1,2,1,Rajasthan Royals,Punjab Kings,SV Samson,Arshdeep Singh,1,0,,16.29,0.4746645092964172,-0.318399727344513,0.318399727344513
+392229,2009-05-17,2009,"Wanderers Stadium, Johannesburg",2,19,6,Deccan Chargers,Punjab Kings,RG Sharma,B Lee,1,0,,52.79,0.4643601265753561,0.3180574966650161,0.3180574966650161
+336027,2008-05-20,2008,"Eden Gardens, Kolkata",1,12,3,Kolkata Knight Riders,Rajasthan Royals,SC Ganguly,YK Pathan,1,0,,28.9,0.4670631289482116,-0.31770882010459905,0.31770882010459905
+829805,2015-05-14,2015,"Wankhede Stadium, Mumbai",2,19,5,Kolkata Knight Riders,Mumbai Indians,YK Pathan,SL Malinga,1,0,,47.48,0.6679585236425302,0.3176075233521651,0.3176075233521651
+1312200,2022-05-29,2022,"Narendra Modi Stadium, Ahmedabad",2,1,1,Gujarat Titans,Rajasthan Royals,WP Saha,TA Boult,0,0,,23.03,0.742279876242664,0.3166943082914616,0.3166943082914616
+501207,2011-04-13,2011,"Dr DY Patil Sports Academy, Navi Mumbai",2,19,1,Pune Warriors,Kochi Tuskers Kerala,MD Mishra,M Muralitharan,0,0,,36.86,0.7505099679299628,0.31664464291533234,0.31664464291533234
+598038,2013-04-30,2013,"Maharashtra Cricket Association Stadium, Pune",2,1,1,Pune Warriors,Chennai Super Kings,RV Uthappa,RA Jadeja,0,0,,24.37,0.5247306512073499,0.31627550584831055,0.31627550584831055
+1359537,2023-05-16,2023,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",2,19,4,Mumbai Indians,Lucknow Super Giants,TH David,Naveen-ul-Haq,0,0,,47.61,0.629530460575952,0.3155960872087812,0.3155960872087812
+598025,2013-04-21,2013,"Punjab Cricket Association IS Bindra Stadium, Mohali",2,20,4,Punjab Kings,Pune Warriors,DA Miller,LJ Wright,2,0,,56.29,0.4020864413822443,0.3147988846645021,0.3147988846645021
+1254113,2021-09-24,2021,Sharjah Cricket Stadium,1,1,2,Royal Challengers Bengaluru,Chennai Super Kings,V Kohli,DL Chahar,4,0,,9.63,0.2264395356178283,-0.31454393267631536,0.31454393267631536
+419109,2010-03-14,2010,"Eden Gardens, Kolkata",1,13,1,Royal Challengers Bengaluru,Kolkata Knight Riders,R Dravid,AD Mathews,0,1,bowled,38.13,0.725761741399765,0.3136133849620819,0.3136133849620819
+336027,2008-05-20,2008,"Eden Gardens, Kolkata",1,11,5,Kolkata Knight Riders,Rajasthan Royals,SC Ganguly,SK Warne,0,0,,25.44,0.4350607991218567,-0.3134137690067291,0.3134137690067291
+1304114,2022-05-20,2022,"Brabourne Stadium, Mumbai",2,14,2,Rajasthan Royals,Chennai Super Kings,R Ashwin,MM Ali,1,0,,32.16,0.7551407157301476,0.31301134661327684,0.31301134661327684
+1527682,2026-04-04,2026,"Narendra Modi Stadium, Ahmedabad",2,20,5,Gujarat Titans,Rajasthan Royals,Rashid Khan,TU Deshpande,0,1,caught,78.32,0.0533631956301198,-0.31237448257738676,0.31237448257738676
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,20,3,Kolkata Knight Riders,Royal Challengers Bengaluru,YK Pathan,R Vinay Kumar,6,0,,34.26,0.6269487142562866,0.31231874227523804,0.31231874227523804
+1359526,2023-05-07,2023,"Sawai Mansingh Stadium, Jaipur",2,20,3,Sunrisers Hyderabad,Rajasthan Royals,Abdul Samad,Sandeep Sharma,2,0,,58.3,0.3987335324289499,0.3116717978917324,0.3116717978917324
+1359537,2023-05-16,2023,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",2,20,1,Mumbai Indians,Lucknow Super Giants,C Green,Mohsin Khan (2),0,0,,47.76,0.6717201509053411,0.3116048661785742,0.3116048661785742
+336032,2008-05-24,2008,"Arun Jaitley Stadium, Delhi",2,20,5,Delhi Capitals,Mumbai Indians,MF Maharoof,A Nehra,4,0,,28.61,0.9565597948149808,0.3111967101378186,0.3111967101378186
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,12,2,Kolkata Knight Riders,Royal Challengers Bengaluru,G Gambhir,KP Appanna,2,0,,13.11,0.6623921692371368,0.31101992726325994,0.31101992726325994
+1254114,2021-10-10,2021,Dubai International Cricket Stadium,2,19,6,Chennai Super Kings,Delhi Capitals,MS Dhoni,Avesh Khan,0,0,,49.37,0.567311924696471,0.31017525399837936,0.31017525399837936
+1359504,2023-04-22,2023,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",2,20,3,Lucknow Super Giants,Gujarat Titans,MP Stoinis,MM Sharma,0,1,caught,63.65,0.251017957909873,-0.3099459396418246,0.3099459396418246
+336040,2008-06-01,2008,"Dr DY Patil Sports Academy, Navi Mumbai",2,20,4,Rajasthan Royals,Chennai Super Kings,SK Warne,L Balaji,1,0,,47.49,0.4943247059819899,0.3099270145664763,0.3099270145664763
+1254083,2021-04-30,2021,"Narendra Modi Stadium, Ahmedabad",1,17,1,Punjab Kings,Royal Challengers Bengaluru,Harpreet Brar,DR Sams,1,0,,53.01,0.3933643102645874,-0.3094026744365692,0.3094026744365692
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,12,1,Kolkata Knight Riders,Royal Challengers Bengaluru,JH Kallis,KP Appanna,1,0,,15.52,0.3513722419738769,-0.3093299865722657,0.3093299865722657
+729281,2014-04-17,2014,Sharjah Cricket Stadium,2,1,1,Royal Challengers Bengaluru,Delhi Capitals,PA Patel,JP Duminy,0,0,,21.77,0.76026784638114,0.3091624305600646,0.3091624305600646
+1136611,2018-05-17,2018,"M Chinnaswamy Stadium, Bengaluru",2,20,2,Sunrisers Hyderabad,Royal Challengers Bengaluru,MK Pandey,Mohammed Siraj,0,0,,62.06,0.1019014988503002,-0.3084881207777282,0.3084881207777282
+1304097,2022-05-06,2022,"Brabourne Stadium, Mumbai",1,3,1,Mumbai Indians,Gujarat Titans,Ishan Kishan,Mohammed Shami,1,0,,10.5,0.3059058785438537,-0.3083753883838654,0.3083753883838654
+1304055,2022-04-02,2022,"Dr DY Patil Sports Academy, Navi Mumbai",2,1,1,Mumbai Indians,Rajasthan Royals,Ishan Kishan,TA Boult,0,0,,27.73,0.2431512372493081,-0.3077845377922721,0.3077845377922721
+1181768,2019-05-12,2019,"Rajiv Gandhi International Stadium, Uppal",2,20,5,Chennai Super Kings,Mumbai Indians,SN Thakur,SL Malinga,2,0,,62.72,0.3523078850715119,-0.307625176903187,0.307625176903187
+1473441,2025-03-24,2025,"Andhra Cricket Association-Visakhapatnam District Cricket Association Stadium, Visakhapatnam",2,19,6,Delhi Capitals,Lucknow Super Giants,Ashutosh Sharma,Prince Yadav,4,0,,50.75,0.5156322428134494,0.3071705688803733,0.3071705688803733
+1136603,2018-05-11,2018,"Sawai Mansingh Stadium, Jaipur",2,20,1,Rajasthan Royals,Chennai Super Kings,JC Buttler,DJ Bravo,0,0,,56.78,0.466465361486268,-0.3071572838240702,0.3071572838240702
+548339,2012-04-25,2012,"Punjab Cricket Association IS Bindra Stadium, Mohali",2,20,1,Mumbai Indians,Punjab Kings,RJ Peterson,Azhar Mahmood,0,0,,32.1,0.8867305559473708,0.3069539379162717,0.3069539379162717
+548368,2012-05-14,2012,"Eden Gardens, Kolkata",2,20,6,Chennai Super Kings,Kolkata Knight Riders,DJ Bravo,R Bhatia,6,0,,66.47,0.005225596542694,-0.3069500146661578,0.3069500146661578
+1422121,2024-03-23,2024,"Eden Gardens, Kolkata",2,20,4,Sunrisers Hyderabad,Kolkata Knight Riders,M Jansen,Harshit Rana,1,0,,54.16,0.5924697749966633,-0.30674331305359537,0.30674331305359537
+829751,2015-04-25,2015,"Wankhede Stadium, Mumbai",2,13,3,Sunrisers Hyderabad,Mumbai Indians,KL Rahul,J Suchith,1,0,,32.94,0.6672138742231771,0.30617755603224245,0.30617755603224245
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,12,5,Kolkata Knight Riders,Royal Challengers Bengaluru,G Gambhir,KP Appanna,6,0,,12.12,0.6680472195148468,0.3061617910861969,0.3061617910861969
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,13,2,Kolkata Knight Riders,Royal Challengers Bengaluru,G Gambhir,TM Dilshan,1,0,,13.64,0.7664789706468582,0.3060751706361771,0.3060751706361771
+1254114,2021-10-10,2021,Dubai International Cricket Stadium,2,20,0,Chennai Super Kings,Delhi Capitals,MS Dhoni,TK Curran,1,0,,50.43,0.5446918304805233,0.3059522851525109,0.3059522851525109
+1082650,2017-05-21,2017,"Rajiv Gandhi International Stadium, Uppal",2,19,6,Rising Pune Supergiant,Mumbai Indians,SPD Smith,JJ Bumrah,2,0,,50.44,0.7541138726786134,0.3058553921140844,0.3058553921140844
+1136588,2018-04-29,2018,"Sawai Mansingh Stadium, Jaipur",2,18,2,Rajasthan Royals,Sunrisers Hyderabad,AM Rahane,Rashid Khan,1,0,,41.45,0.5930603738657151,0.3057929958222213,0.3057929958222213
+981017,2016-05-27,2016,"Arun Jaitley Stadium, Delhi",2,20,1,Sunrisers Hyderabad,Gujarat Lions,DA Warner,P Kumar,4,0,,32.48,0.8890752330510632,0.3036236583872718,0.3036236583872718
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,13,6,Kolkata Knight Riders,Royal Challengers Bengaluru,JH Kallis,TM Dilshan,1,0,,11.49,0.4454697370529175,-0.3036065697669983,0.3036065697669983
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,16,3,Kolkata Knight Riders,Royal Challengers Bengaluru,JH Kallis,DL Vettori,1,0,,26.12,0.3347812294960022,-0.3028777241706848,0.3028777241706848
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,16,1,Kolkata Knight Riders,Royal Challengers Bengaluru,JH Kallis,DL Vettori,1,0,,26.79,0.3402121067047119,-0.3028722107410431,0.3028722107410431
+392225,2009-05-14,2009,"Kingsmead, Durban",2,20,4,Mumbai Indians,Rajasthan Royals,Harbhajan Singh,MM Patel,1,0,,60.78,0.3721882020291723,-0.30241250344827303,0.30241250344827303
+392229,2009-05-17,2009,"Wanderers Stadium, Johannesburg",2,20,5,Deccan Chargers,Punjab Kings,RP Singh,IK Pathan,0,1,caught and bowled,69.87,0.2577544830174967,-0.3022130863540574,0.3022130863540574
+1082639,2017-05-09,2017,"Punjab Cricket Association IS Bindra Stadium, Mohali",2,13,5,Kolkata Knight Riders,Punjab Kings,CA Lynn,Swapnil Singh,1,0,,34.25,0.6172313629173801,0.30219871718681973,0.30219871718681973
+548344,2012-04-28,2012,"Eden Gardens, Kolkata",1,13,3,Kolkata Knight Riders,Royal Challengers Bengaluru,JH Kallis,TM Dilshan,1,0,,13.72,0.4643392562866211,-0.3021397143602371,0.3021397143602371
+1216501,2020-10-07,2020,"Sheikh Zayed Stadium, Abu Dhabi",2,16,5,Chennai Super Kings,Kolkata Knight Riders,SM Curran,SP Narine,4,0,,43.16,0.7114315182961813,0.30180291727318725,0.30180291727318725

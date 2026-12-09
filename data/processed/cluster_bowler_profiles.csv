@@ -1,0 +1,5 @@
+archetype,low_econ,high_econ,econ_diff,high_dot_pct,high_wkt_rate,stability_score,total_balls,count,role
+Clutch Improvers,7.45,7.54,0.1,36.87,6.28,45.07,2028.76,34,Bowler
+High-Variance / Exposed,8.49,9.88,1.39,30.82,5.98,28.84,1529.28,18,Bowler
+Pressure Containers,8.47,7.32,-1.15,40.72,6.54,64.9,1397.96,26,Bowler
+Pressure Strike Bowlers,8.86,8.8,-0.05,34.27,7.62,46.05,1843.88,33,Bowler

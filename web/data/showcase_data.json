@@ -1,0 +1,1713 @@
+{
+  "validation": {
+    "total_matches": 1243,
+    "seasons": [
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "season_count": 19,
+    "regular_deliveries": 295557,
+    "super_over_deliveries": 175,
+    "unique_standardized_teams": [
+      "Chennai Super Kings",
+      "Deccan Chargers",
+      "Delhi Capitals",
+      "Gujarat Lions",
+      "Gujarat Titans",
+      "Kochi Tuskers Kerala",
+      "Kolkata Knight Riders",
+      "Lucknow Super Giants",
+      "Mumbai Indians",
+      "Pune Warriors",
+      "Punjab Kings",
+      "Rajasthan Royals",
+      "Rising Pune Supergiant",
+      "Royal Challengers Bengaluru",
+      "Sunrisers Hyderabad"
+    ],
+    "unique_standardized_venues": 36,
+    "dls_matches": 23,
+    "super_over_matches": 16,
+    "tie_matches": 16,
+    "no_result_matches": 9,
+    "wides_deliveries": 9871,
+    "noball_deliveries": 1221,
+    "negative_runs_count": 0,
+    "null_batter_ids": 0,
+    "null_bowler_ids": 0,
+    "duplicate_ball_keys": 0,
+    "max_legal_balls_in_over": 7,
+    "player_ids_with_multiple_raw_names_merged": 3,
+    "sample_merged_player_aliases": {
+      "21d4e29b": [
+        "NA Saini",
+        "Navdeep Saini"
+      ],
+      "12314277": [
+        "Arshad Khan",
+        "Arshad Khan (2)"
+      ],
+      "d7423da1": [
+        "S Arora",
+        "Salil Arora"
+      ]
+    }
+  },
+  "eda": {
+    "phase_inn": [
+      {
+        "innings": 1,
+        "phase": "Powerplay (1-6)",
+        "run_rate": 7.945,
+        "economy_rate": 7.774,
+        "wickets_per_over": 0.233,
+        "dot_pct": 46.634,
+        "boundary_pct": 19.89
+      },
+      {
+        "innings": 1,
+        "phase": "Middle (7-15)",
+        "run_rate": 7.932,
+        "economy_rate": 7.815,
+        "wickets_per_over": 0.252,
+        "dot_pct": 31.493,
+        "boundary_pct": 14.12
+      },
+      {
+        "innings": 1,
+        "phase": "Death (16-20)",
+        "run_rate": 10.336,
+        "economy_rate": 10.145,
+        "wickets_per_over": 0.513,
+        "dot_pct": 27.166,
+        "boundary_pct": 21.501
+      },
+      {
+        "innings": 2,
+        "phase": "Powerplay (1-6)",
+        "run_rate": 8.233,
+        "economy_rate": 8.06,
+        "wickets_per_over": 0.249,
+        "dot_pct": 45.937,
+        "boundary_pct": 20.902
+      },
+      {
+        "innings": 2,
+        "phase": "Middle (7-15)",
+        "run_rate": 7.97,
+        "economy_rate": 7.842,
+        "wickets_per_over": 0.269,
+        "dot_pct": 32.041,
+        "boundary_pct": 14.411
+      },
+      {
+        "innings": 2,
+        "phase": "Death (16-20)",
+        "run_rate": 9.702,
+        "economy_rate": 9.536,
+        "wickets_per_over": 0.497,
+        "dot_pct": 30.111,
+        "boundary_pct": 19.793
+      }
+    ],
+    "highest_scoring_season": {
+      "season": 2026.0,
+      "avg_1st_inn_score": 195.7,
+      "run_rate": 9.88
+    },
+    "lowest_scoring_season": {
+      "season": 2009.0,
+      "avg_1st_inn_score": 150.34,
+      "run_rate": 7.48
+    },
+    "top_venue_scoring": {
+      "venue": "Narendra Modi Stadium, Ahmedabad",
+      "avg_1st_inn_score": 179.82,
+      "chase_win_pct": 49.02,
+      "total_matches": 53
+    },
+    "lowest_venue_scoring": {
+      "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+      "avg_1st_inn_score": 158.97,
+      "chase_win_pct": 60.0,
+      "total_matches": 37
+    }
+  },
+  "pressure": {
+    "mean_pi_inn1": 32.58,
+    "mean_pi_inn2": 34.3,
+    "distribution": [
+      {
+        "innings": 1,
+        "pressure_label": "Low",
+        "deliveries": 61153,
+        "pct": 39.9
+      },
+      {
+        "innings": 1,
+        "pressure_label": "Medium",
+        "deliveries": 64897,
+        "pct": 42.35
+      },
+      {
+        "innings": 1,
+        "pressure_label": "High",
+        "deliveries": 24261,
+        "pct": 15.83
+      },
+      {
+        "innings": 1,
+        "pressure_label": "Extreme",
+        "deliveries": 2943,
+        "pct": 1.92
+      },
+      {
+        "innings": 2,
+        "pressure_label": "Low",
+        "deliveries": 56097,
+        "pct": 39.42
+      },
+      {
+        "innings": 2,
+        "pressure_label": "Medium",
+        "deliveries": 57552,
+        "pct": 40.44
+      },
+      {
+        "innings": 2,
+        "pressure_label": "High",
+        "deliveries": 21632,
+        "pct": 15.2
+      },
+      {
+        "innings": 2,
+        "pressure_label": "Extreme",
+        "deliveries": 7022,
+        "pct": 4.93
+      }
+    ],
+    "empirical_outcomes": [
+      {
+        "pressure_label": "Low",
+        "deliveries": 117250,
+        "run_rate": 8.474,
+        "wicket_pct_per_ball": 4.168,
+        "dot_pct": 36.556
+      },
+      {
+        "pressure_label": "Medium",
+        "deliveries": 122449,
+        "run_rate": 8.449,
+        "wicket_pct_per_ball": 5.045,
+        "dot_pct": 34.714
+      },
+      {
+        "pressure_label": "High",
+        "deliveries": 45893,
+        "run_rate": 8.723,
+        "wicket_pct_per_ball": 7.034,
+        "dot_pct": 33.818
+      },
+      {
+        "pressure_label": "Extreme",
+        "deliveries": 9965,
+        "run_rate": 7.426,
+        "wicket_pct_per_ball": 9.666,
+        "dot_pct": 42.601
+      }
+    ],
+    "sensitivity": [
+      {
+        "scheme": "Baseline",
+        "eligible_batters": 53,
+        "batter_spearman_rho": 1.0,
+        "batter_kendall_tau": 1.0,
+        "batter_top10_overlap": 10,
+        "eligible_bowlers": 67,
+        "bowler_spearman_rho": 1.0,
+        "bowler_kendall_tau": 1.0,
+        "bowler_top10_overlap": 10
+      },
+      {
+        "scheme": "Pace_RRR_Heavy",
+        "eligible_batters": 53,
+        "batter_spearman_rho": 0.9586,
+        "batter_kendall_tau": 0.8491,
+        "batter_top10_overlap": 9,
+        "eligible_bowlers": 67,
+        "bowler_spearman_rho": 0.9444,
+        "bowler_kendall_tau": 0.8064,
+        "bowler_top10_overlap": 7
+      },
+      {
+        "scheme": "Wicket_Heavy",
+        "eligible_batters": 53,
+        "batter_spearman_rho": 0.9374,
+        "batter_kendall_tau": 0.8041,
+        "batter_top10_overlap": 8,
+        "eligible_bowlers": 67,
+        "bowler_spearman_rho": 0.9665,
+        "bowler_kendall_tau": 0.8399,
+        "bowler_top10_overlap": 8
+      },
+      {
+        "scheme": "Momentum_Heavy",
+        "eligible_batters": 53,
+        "batter_spearman_rho": 0.8777,
+        "batter_kendall_tau": 0.7034,
+        "batter_top10_overlap": 8,
+        "eligible_bowlers": 67,
+        "bowler_spearman_rho": 0.9303,
+        "bowler_kendall_tau": 0.7817,
+        "bowler_top10_overlap": 6
+      },
+      {
+        "scheme": "Crunch_Stage_Heavy",
+        "eligible_batters": 53,
+        "batter_spearman_rho": 0.9177,
+        "batter_kendall_tau": 0.7678,
+        "batter_top10_overlap": 7,
+        "eligible_bowlers": 67,
+        "bowler_spearman_rho": 0.9582,
+        "bowler_kendall_tau": 0.8263,
+        "bowler_top10_overlap": 8
+      }
+    ]
+  },
+  "models": {
+    "best_inn1_model": "XGBoost",
+    "best_inn2_model": "LogisticRegression",
+    "inn1_features": [
+      "balls_bowled",
+      "balls_left",
+      "runs_so_far",
+      "wickets_lost_so_far",
+      "wickets_left",
+      "crr",
+      "venue_avg_score_prior",
+      "venue_phase_par_rr",
+      "inn1_par_gap_rr",
+      "phase_code",
+      "runs_last_6",
+      "runs_last_12",
+      "dots_last_12",
+      "wkts_last_12",
+      "consec_dot_balls",
+      "balls_since_boundary",
+      "partnership_runs",
+      "partnership_balls",
+      "batter_form_sr",
+      "batter_form_avg",
+      "bowler_form_econ",
+      "bowler_form_sr",
+      "match_importance",
+      "pressure_index"
+    ],
+    "inn2_features": [
+      "balls_bowled",
+      "balls_left",
+      "runs_so_far",
+      "runs_left",
+      "target_runs",
+      "wickets_lost_so_far",
+      "wickets_left",
+      "crr",
+      "rrr",
+      "initial_rrr",
+      "rrr_minus_crr",
+      "venue_avg_score_prior",
+      "phase_code",
+      "runs_last_6",
+      "runs_last_12",
+      "dots_last_12",
+      "wkts_last_12",
+      "consec_dot_balls",
+      "balls_since_boundary",
+      "partnership_runs",
+      "partnership_balls",
+      "batter_form_sr",
+      "batter_form_avg",
+      "bowler_form_econ",
+      "bowler_form_sr",
+      "match_importance",
+      "pressure_index"
+    ],
+    "splits": {
+      "total_clean_deliveries": 295557,
+      "modeling_deliveries_excl_tie_nr": 290752,
+      "train_2008_2022_deliveries": 221948,
+      "val_2023_deliveries": 17745,
+      "test_2024_2026_deliveries": 51059,
+      "train_matches": 932,
+      "val_matches": 73,
+      "test_matches": 213
+    },
+    "comparison": [
+      {
+        "model": "LogisticRegression",
+        "inn1_test_logloss": 0.6402,
+        "inn1_test_brier": 0.2228,
+        "inn1_test_auc": 0.7137,
+        "inn2_test_logloss": 0.3855,
+        "inn2_test_brier": 0.1242,
+        "inn2_test_auc": 0.9149,
+        "pooled_test_logloss": 0.5179,
+        "pooled_test_brier": 0.1755,
+        "pooled_test_auc": 0.8155
+      },
+      {
+        "model": "RandomForest",
+        "inn1_test_logloss": 0.6563,
+        "inn1_test_brier": 0.23,
+        "inn1_test_auc": 0.7074,
+        "inn2_test_logloss": 0.4211,
+        "inn2_test_brier": 0.135,
+        "inn2_test_auc": 0.9059,
+        "pooled_test_logloss": 0.5434,
+        "pooled_test_brier": 0.1844,
+        "pooled_test_auc": 0.7964
+      },
+      {
+        "model": "XGBoost",
+        "inn1_test_logloss": 0.6553,
+        "inn1_test_brier": 0.2307,
+        "inn1_test_auc": 0.7051,
+        "inn2_test_logloss": 0.422,
+        "inn2_test_brier": 0.1348,
+        "inn2_test_auc": 0.9094,
+        "pooled_test_logloss": 0.5433,
+        "pooled_test_brier": 0.1847,
+        "pooled_test_auc": 0.7947
+      }
+    ]
+  },
+  "players": {
+    "eligible_batters": 85,
+    "eligible_bowlers": 111,
+    "top10_batters": [
+      {
+        "clutch_rank": 1,
+        "batter": "Tilak Varma",
+        "low_sr": 134.88,
+        "high_sr": 189.96,
+        "sr_diff": 55.07,
+        "high_avg": 54.38,
+        "stability_score": 92.84,
+        "clutch_score": 2.46
+      },
+      {
+        "clutch_rank": 2,
+        "batter": "AB de Villiers",
+        "low_sr": 147.33,
+        "high_sr": 187.74,
+        "sr_diff": 40.41,
+        "high_avg": 34.45,
+        "stability_score": 56.84,
+        "clutch_score": 1.81
+      },
+      {
+        "clutch_rank": 3,
+        "batter": "MA Agarwal",
+        "low_sr": 130.25,
+        "high_sr": 174.51,
+        "sr_diff": 44.26,
+        "high_avg": 53.4,
+        "stability_score": 75.86,
+        "clutch_score": 1.79
+      },
+      {
+        "clutch_rank": 4,
+        "batter": "KS Williamson",
+        "low_sr": 120.72,
+        "high_sr": 172.96,
+        "sr_diff": 52.24,
+        "high_avg": 39.29,
+        "stability_score": 82.37,
+        "clutch_score": 1.68
+      },
+      {
+        "clutch_rank": 5,
+        "batter": "CH Gayle",
+        "low_sr": 148.55,
+        "high_sr": 157.52,
+        "sr_diff": 8.96,
+        "high_avg": 120.5,
+        "stability_score": 52.32,
+        "clutch_score": 1.63
+      },
+      {
+        "clutch_rank": 6,
+        "batter": "SV Samson",
+        "low_sr": 139.05,
+        "high_sr": 176.47,
+        "sr_diff": 37.42,
+        "high_avg": 36.0,
+        "stability_score": 61.61,
+        "clutch_score": 1.45
+      },
+      {
+        "clutch_rank": 7,
+        "batter": "RK Singh",
+        "low_sr": 134.72,
+        "high_sr": 169.71,
+        "sr_diff": 34.98,
+        "high_avg": 43.42,
+        "stability_score": 65.12,
+        "clutch_score": 1.32
+      },
+      {
+        "clutch_rank": 8,
+        "batter": "T Stubbs",
+        "low_sr": 139.66,
+        "high_sr": 170.66,
+        "sr_diff": 31.01,
+        "high_avg": 41.3,
+        "stability_score": 56.64,
+        "clutch_score": 1.24
+      },
+      {
+        "clutch_rank": 9,
+        "batter": "Dhruv Jurel",
+        "low_sr": 149.19,
+        "high_sr": 174.19,
+        "sr_diff": 25.0,
+        "high_avg": 30.0,
+        "stability_score": 48.46,
+        "clutch_score": 1.06
+      },
+      {
+        "clutch_rank": 10,
+        "batter": "DA Miller",
+        "low_sr": 131.65,
+        "high_sr": 165.93,
+        "sr_diff": 34.28,
+        "high_avg": 30.9,
+        "stability_score": 56.92,
+        "clutch_score": 1.01
+      }
+    ],
+    "top10_bowlers": [
+      {
+        "clutch_rank": 1,
+        "bowler": "S Nadeem",
+        "low_econ": 7.79,
+        "high_econ": 5.72,
+        "econ_diff": -2.06,
+        "high_dot_pct": 43.42,
+        "stability_score": 82.47,
+        "clutch_score": 1.49
+      },
+      {
+        "clutch_rank": 2,
+        "bowler": "Harshit Rana",
+        "low_econ": 10.06,
+        "high_econ": 7.68,
+        "econ_diff": -2.38,
+        "high_dot_pct": 45.33,
+        "stability_score": 80.19,
+        "clutch_score": 1.38
+      },
+      {
+        "clutch_rank": 3,
+        "bowler": "S Sreesanth",
+        "low_econ": 8.4,
+        "high_econ": 6.98,
+        "econ_diff": -1.43,
+        "high_dot_pct": 52.5,
+        "stability_score": 79.4,
+        "clutch_score": 1.27
+      },
+      {
+        "clutch_rank": 4,
+        "bowler": "CV Varun",
+        "low_econ": 7.98,
+        "high_econ": 6.81,
+        "econ_diff": -1.17,
+        "high_dot_pct": 41.14,
+        "stability_score": 65.86,
+        "clutch_score": 1.13
+      },
+      {
+        "clutch_rank": 5,
+        "bowler": "JA Morkel",
+        "low_econ": 8.45,
+        "high_econ": 6.99,
+        "econ_diff": -1.47,
+        "high_dot_pct": 37.5,
+        "stability_score": 68.99,
+        "clutch_score": 1.12
+      },
+      {
+        "clutch_rank": 6,
+        "bowler": "IK Pathan",
+        "low_econ": 8.03,
+        "high_econ": 6.63,
+        "econ_diff": -1.39,
+        "high_dot_pct": 39.89,
+        "stability_score": 73.53,
+        "clutch_score": 1.08
+      },
+      {
+        "clutch_rank": 7,
+        "bowler": "CH Morris",
+        "low_econ": 8.31,
+        "high_econ": 6.96,
+        "econ_diff": -1.35,
+        "high_dot_pct": 37.34,
+        "stability_score": 67.72,
+        "clutch_score": 1.07
+      },
+      {
+        "clutch_rank": 8,
+        "bowler": "RD Chahar",
+        "low_econ": 8.02,
+        "high_econ": 6.63,
+        "econ_diff": -1.39,
+        "high_dot_pct": 40.68,
+        "stability_score": 69.45,
+        "clutch_score": 1.05
+      },
+      {
+        "clutch_rank": 9,
+        "bowler": "Harbhajan Singh",
+        "low_econ": 7.21,
+        "high_econ": 6.38,
+        "econ_diff": -0.83,
+        "high_dot_pct": 42.25,
+        "stability_score": 64.53,
+        "clutch_score": 1.04
+      },
+      {
+        "clutch_rank": 10,
+        "bowler": "VR Aaron",
+        "low_econ": 9.34,
+        "high_econ": 7.28,
+        "econ_diff": -2.06,
+        "high_dot_pct": 44.79,
+        "stability_score": 80.42,
+        "clutch_score": 1.0
+      }
+    ],
+    "yoy_repeatability": [
+      {
+        "role": "Batter",
+        "metric": "low_sr",
+        "label": "Baseline Low-Pressure SR",
+        "n_season_pairs": 130,
+        "pearson_r": 0.3812,
+        "pearson_p": 1e-05,
+        "spearman_rho": 0.3454,
+        "spearman_p": 6e-05
+      },
+      {
+        "role": "Batter",
+        "metric": "high_sr",
+        "label": "High-Pressure SR",
+        "n_season_pairs": 130,
+        "pearson_r": 0.079,
+        "pearson_p": 0.37134,
+        "spearman_rho": 0.0672,
+        "spearman_p": 0.44765
+      },
+      {
+        "role": "Batter",
+        "metric": "sr_diff",
+        "label": "Clutch SR Diff (High - Low)",
+        "n_season_pairs": 130,
+        "pearson_r": 0.1087,
+        "pearson_p": 0.21816,
+        "spearman_rho": 0.1111,
+        "spearman_p": 0.2084
+      },
+      {
+        "role": "Bowler",
+        "metric": "low_econ",
+        "label": "Baseline Low-Pressure Econ",
+        "n_season_pairs": 313,
+        "pearson_r": 0.4987,
+        "pearson_p": 0.0,
+        "spearman_rho": 0.4719,
+        "spearman_p": 0.0
+      },
+      {
+        "role": "Bowler",
+        "metric": "high_econ",
+        "label": "High-Pressure Econ",
+        "n_season_pairs": 313,
+        "pearson_r": 0.2784,
+        "pearson_p": 0.0,
+        "spearman_rho": 0.2985,
+        "spearman_p": 0.0
+      },
+      {
+        "role": "Bowler",
+        "metric": "econ_diff",
+        "label": "Clutch Econ Diff (High - Low)",
+        "n_season_pairs": 313,
+        "pearson_r": 0.0985,
+        "pearson_p": 0.08179,
+        "spearman_rho": 0.113,
+        "spearman_p": 0.04579
+      }
+    ]
+  },
+  "advanced": {
+    "8a_clustering": {
+      "batter_silhouette": {
+        "3": 0.2344,
+        "4": 0.2738,
+        "5": 0.2806
+      },
+      "bowler_silhouette": {
+        "3": 0.2192,
+        "4": 0.2227,
+        "5": 0.2198
+      },
+      "batter_profiles": [
+        {
+          "archetype": "Clutch Accelerators",
+          "low_sr": 131.99,
+          "high_sr": 167.98,
+          "sr_diff": 35.99,
+          "high_avg": 45.24,
+          "high_dot_pct": 29.12,
+          "high_boundary_pct": 23.52,
+          "stability_score": 66.1,
+          "total_balls": 2683.57,
+          "count": 14,
+          "role": "Batter"
+        },
+        {
+          "archetype": "Crisis Anchors",
+          "low_sr": 147.71,
+          "high_sr": 155.17,
+          "sr_diff": 7.46,
+          "high_avg": 28.2,
+          "high_dot_pct": 33.63,
+          "high_boundary_pct": 20.81,
+          "stability_score": 38.17,
+          "total_balls": 1974.64,
+          "count": 25,
+          "role": "Batter"
+        },
+        {
+          "archetype": "Low-Pressure Front-Runners",
+          "low_sr": 127.67,
+          "high_sr": 123.31,
+          "sr_diff": -4.35,
+          "high_avg": 18.06,
+          "high_dot_pct": 38.15,
+          "high_boundary_pct": 14.48,
+          "stability_score": 22.76,
+          "total_balls": 2090.4,
+          "count": 15,
+          "role": "Batter"
+        },
+        {
+          "archetype": "Steady Accumulators",
+          "low_sr": 120.65,
+          "high_sr": 138.92,
+          "sr_diff": 18.27,
+          "high_avg": 25.36,
+          "high_dot_pct": 32.5,
+          "high_boundary_pct": 16.77,
+          "stability_score": 51.55,
+          "total_balls": 1159.71,
+          "count": 31,
+          "role": "Batter"
+        }
+      ],
+      "bowler_profiles": [
+        {
+          "archetype": "Clutch Improvers",
+          "low_econ": 7.45,
+          "high_econ": 7.54,
+          "econ_diff": 0.1,
+          "high_dot_pct": 36.87,
+          "high_wkt_rate": 6.28,
+          "stability_score": 45.07,
+          "total_balls": 2028.76,
+          "count": 34,
+          "role": "Bowler"
+        },
+        {
+          "archetype": "High-Variance / Exposed",
+          "low_econ": 8.49,
+          "high_econ": 9.88,
+          "econ_diff": 1.39,
+          "high_dot_pct": 30.82,
+          "high_wkt_rate": 5.98,
+          "stability_score": 28.84,
+          "total_balls": 1529.28,
+          "count": 18,
+          "role": "Bowler"
+        },
+        {
+          "archetype": "Pressure Containers",
+          "low_econ": 8.47,
+          "high_econ": 7.32,
+          "econ_diff": -1.15,
+          "high_dot_pct": 40.72,
+          "high_wkt_rate": 6.54,
+          "stability_score": 64.9,
+          "total_balls": 1397.96,
+          "count": 26,
+          "role": "Bowler"
+        },
+        {
+          "archetype": "Pressure Strike Bowlers",
+          "low_econ": 8.86,
+          "high_econ": 8.8,
+          "econ_diff": -0.05,
+          "high_dot_pct": 34.27,
+          "high_wkt_rate": 7.62,
+          "stability_score": 46.05,
+          "total_balls": 1843.88,
+          "count": 33,
+          "role": "Bowler"
+        }
+      ]
+    },
+    "8b_matchups": {
+      "source": "mavaali/cricket-mcp player_meta.csv (compiled from ESPNCricinfo via cricketdata, matched by cricsheet_id)",
+      "legal_ball_coverage_pct": 99.26,
+      "league_summary": [
+        {
+          "bowling_category": "Pace",
+          "regime": "High/Extreme",
+          "balls": 37546,
+          "runs": 51590,
+          "outs": 2810,
+          "dots": 13969,
+          "boundaries": 6701,
+          "strike_rate": 137.4,
+          "batting_avg": 18.36,
+          "dot_pct": 37.21,
+          "boundary_pct": 17.85
+        },
+        {
+          "bowling_category": "Pace",
+          "regime": "Low/Medium",
+          "balls": 144632,
+          "runs": 198030,
+          "outs": 6632,
+          "dots": 57006,
+          "boundaries": 28560,
+          "strike_rate": 136.92,
+          "batting_avg": 29.86,
+          "dot_pct": 39.41,
+          "boundary_pct": 19.75
+        },
+        {
+          "bowling_category": "Spin",
+          "regime": "High/Extreme",
+          "balls": 15794,
+          "runs": 19151,
+          "outs": 967,
+          "dots": 6074,
+          "boundaries": 2099,
+          "strike_rate": 121.25,
+          "batting_avg": 19.8,
+          "dot_pct": 38.46,
+          "boundary_pct": 13.29
+        },
+        {
+          "bowling_category": "Spin",
+          "regime": "Low/Medium",
+          "balls": 85593,
+          "runs": 109132,
+          "outs": 3596,
+          "dots": 29118,
+          "boundaries": 12356,
+          "strike_rate": 127.5,
+          "batting_avg": 30.35,
+          "dot_pct": 34.02,
+          "boundary_pct": 14.44
+        }
+      ],
+      "top_hp_vs_pace": [
+        {
+          "batter": "AB de Villiers",
+          "pace_balls": 255.0,
+          "pace_sr": 204.31,
+          "spin_balls": 112.0,
+          "spin_sr": 150.0
+        },
+        {
+          "batter": "Tilak Varma",
+          "pace_balls": 150.0,
+          "pace_sr": 198.0,
+          "spin_balls": 78.0,
+          "spin_sr": 175.64
+        },
+        {
+          "batter": "AD Russell",
+          "pace_balls": 409.0,
+          "pace_sr": 186.06,
+          "spin_balls": 187.0,
+          "spin_sr": 159.89
+        },
+        {
+          "batter": "SO Hetmyer",
+          "pace_balls": 205.0,
+          "pace_sr": 183.41,
+          "spin_balls": 124.0,
+          "spin_sr": 133.87
+        },
+        {
+          "batter": "RK Singh",
+          "pace_balls": 199.0,
+          "pace_sr": 178.89,
+          "spin_balls": 81.0,
+          "spin_sr": 130.86
+        }
+      ],
+      "top_hp_vs_spin": [
+        {
+          "batter": "Tilak Varma",
+          "spin_balls": 78.0,
+          "spin_sr": 175.64,
+          "pace_balls": 150.0,
+          "pace_sr": 198.0
+        },
+        {
+          "batter": "Yuvraj Singh",
+          "spin_balls": 120.0,
+          "spin_sr": 169.17,
+          "pace_balls": 180.0,
+          "pace_sr": 127.78
+        },
+        {
+          "batter": "N Rana",
+          "spin_balls": 80.0,
+          "spin_sr": 160.0,
+          "pace_balls": 173.0,
+          "pace_sr": 148.55
+        },
+        {
+          "batter": "AD Russell",
+          "spin_balls": 187.0,
+          "spin_sr": 159.89,
+          "pace_balls": 409.0,
+          "pace_sr": 186.06
+        },
+        {
+          "batter": "YK Pathan",
+          "spin_balls": 132.0,
+          "spin_sr": 159.85,
+          "pace_balls": 316.0,
+          "pace_sr": 156.33
+        }
+      ]
+    },
+    "8c_momentum": {
+      "table": [
+        {
+          "dot_streak_bin": "0",
+          "balls": 187506,
+          "wickets": 9814,
+          "next_dot_pct": 33.397,
+          "raw_wicket_pct": 5.234,
+          "matched_wicket_pct": 5.163
+        },
+        {
+          "dot_streak_bin": "1",
+          "balls": 59974,
+          "wickets": 3053,
+          "next_dot_pct": 37.446,
+          "raw_wicket_pct": 5.091,
+          "matched_wicket_pct": 5.167
+        },
+        {
+          "dot_streak_bin": "2",
+          "balls": 21580,
+          "wickets": 1039,
+          "next_dot_pct": 41.325,
+          "raw_wicket_pct": 4.815,
+          "matched_wicket_pct": 4.975
+        },
+        {
+          "dot_streak_bin": "3",
+          "balls": 8554,
+          "wickets": 384,
+          "next_dot_pct": 45.184,
+          "raw_wicket_pct": 4.489,
+          "matched_wicket_pct": 4.606
+        },
+        {
+          "dot_streak_bin": "4+",
+          "balls": 6851,
+          "wickets": 316,
+          "next_dot_pct": 48.533,
+          "raw_wicket_pct": 4.612,
+          "matched_wicket_pct": 4.574
+        }
+      ],
+      "adjusted_log_odds_per_dot": -0.0282,
+      "adjusted_odds_ratio_per_dot": 0.9722
+    },
+    "8d_turning_points": {
+      "showcase_matches": [
+        {
+          "match_id": 1527688,
+          "date": "2026-04-09",
+          "teams": "Kolkata Knight Riders vs Lucknow Super Giants",
+          "total_wp_swing": 7.01,
+          "max_single_ball_swing": 0.852
+        },
+        {
+          "match_id": 1254114,
+          "date": "2021-10-10",
+          "stage": "Qualifier 1",
+          "teams": "Delhi Capitals vs Chennai Super Kings",
+          "total_wp_swing": 5.62,
+          "max_single_ball_swing": 0.31
+        }
+      ]
+    },
+    "8e_bbl_cross_league": {
+      "bbl_matches": 662,
+      "bbl_deliveries": 153205,
+      "bbl_inn1_model_used": "XGBoost",
+      "bbl_inn2_model_used": "LogisticRegression",
+      "bbl_inn1_logloss": 0.6348,
+      "bbl_inn1_auc": 0.6882,
+      "bbl_inn2_logloss": 0.4089,
+      "bbl_inn2_auc": 0.8957,
+      "bbl_pooled_logloss": 0.527,
+      "bbl_pooled_brier": 0.1797,
+      "bbl_pooled_auc": 0.8044,
+      "ipl_overall_rr": 8.47,
+      "bbl_overall_rr": 8.14,
+      "ipl_mean_pi": 33.4,
+      "bbl_mean_pi": 33.49
+    }
+  },
+  "top_batters": [
+    {
+      "clutch_rank": 1,
+      "batter": "Tilak Varma",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 1284.0,
+      "low_sr": 134.88,
+      "high_sr": 189.96,
+      "sr_diff": 55.07,
+      "high_avg": 54.38,
+      "stability_score": 92.84,
+      "clutch_score": 2.46
+    },
+    {
+      "clutch_rank": 2,
+      "batter": "AB de Villiers",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 3403.0,
+      "low_sr": 147.33,
+      "high_sr": 187.74,
+      "sr_diff": 40.41,
+      "high_avg": 34.45,
+      "stability_score": 56.84,
+      "clutch_score": 1.81
+    },
+    {
+      "clutch_rank": 3,
+      "batter": "MA Agarwal",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 2064.0,
+      "low_sr": 130.25,
+      "high_sr": 174.51,
+      "sr_diff": 44.26,
+      "high_avg": 53.4,
+      "stability_score": 75.86,
+      "clutch_score": 1.79
+    },
+    {
+      "clutch_rank": 4,
+      "batter": "KS Williamson",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 1694.0,
+      "low_sr": 120.72,
+      "high_sr": 172.96,
+      "sr_diff": 52.24,
+      "high_avg": 39.29,
+      "stability_score": 82.37,
+      "clutch_score": 1.68
+    },
+    {
+      "clutch_rank": 5,
+      "batter": "CH Gayle",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 3333.0,
+      "low_sr": 148.55,
+      "high_sr": 157.52,
+      "sr_diff": 8.96,
+      "high_avg": 120.5,
+      "stability_score": 52.32,
+      "clutch_score": 1.63
+    },
+    {
+      "clutch_rank": 6,
+      "batter": "SV Samson",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 3671.0,
+      "low_sr": 139.05,
+      "high_sr": 176.47,
+      "sr_diff": 37.42,
+      "high_avg": 36.0,
+      "stability_score": 61.61,
+      "clutch_score": 1.45
+    },
+    {
+      "clutch_rank": 7,
+      "batter": "RK Singh",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 955.0,
+      "low_sr": 134.72,
+      "high_sr": 169.71,
+      "sr_diff": 34.98,
+      "high_avg": 43.42,
+      "stability_score": 65.12,
+      "clutch_score": 1.32
+    },
+    {
+      "clutch_rank": 8,
+      "batter": "T Stubbs",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 648.0,
+      "low_sr": 139.66,
+      "high_sr": 170.66,
+      "sr_diff": 31.01,
+      "high_avg": 41.3,
+      "stability_score": 56.64,
+      "clutch_score": 1.24
+    },
+    {
+      "clutch_rank": 9,
+      "batter": "Dhruv Jurel",
+      "archetype": "Crisis Anchors",
+      "total_balls": 775.0,
+      "low_sr": 149.19,
+      "high_sr": 174.19,
+      "sr_diff": 25.0,
+      "high_avg": 30.0,
+      "stability_score": 48.46,
+      "clutch_score": 1.06
+    },
+    {
+      "clutch_rank": 10,
+      "batter": "DA Miller",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 2357.0,
+      "low_sr": 131.65,
+      "high_sr": 165.93,
+      "sr_diff": 34.28,
+      "high_avg": 30.9,
+      "stability_score": 56.92,
+      "clutch_score": 1.01
+    },
+    {
+      "clutch_rank": 11,
+      "batter": "RG Sharma",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 5514.0,
+      "low_sr": 129.71,
+      "high_sr": 165.13,
+      "sr_diff": 35.42,
+      "high_avg": 29.43,
+      "stability_score": 61.44,
+      "clutch_score": 0.99
+    },
+    {
+      "clutch_rank": 12,
+      "batter": "TH David",
+      "archetype": "Crisis Anchors",
+      "total_balls": 650.0,
+      "low_sr": 175.21,
+      "high_sr": 179.32,
+      "sr_diff": 4.11,
+      "high_avg": 33.06,
+      "stability_score": 43.59,
+      "clutch_score": 0.86
+    },
+    {
+      "clutch_rank": 13,
+      "batter": "MK Pandey",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 3293.0,
+      "low_sr": 118.6,
+      "high_sr": 153.62,
+      "sr_diff": 35.02,
+      "high_avg": 42.45,
+      "stability_score": 75.58,
+      "clutch_score": 0.84
+    },
+    {
+      "clutch_rank": 14,
+      "batter": "AD Russell",
+      "archetype": "Crisis Anchors",
+      "total_balls": 1522.0,
+      "low_sr": 171.81,
+      "high_sr": 177.85,
+      "sr_diff": 6.04,
+      "high_avg": 31.18,
+      "stability_score": 38.35,
+      "clutch_score": 0.82
+    },
+    {
+      "clutch_rank": 15,
+      "batter": "MS Dhoni",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 3957.0,
+      "low_sr": 128.29,
+      "high_sr": 156.5,
+      "sr_diff": 28.2,
+      "high_avg": 40.22,
+      "stability_score": 57.58,
+      "clutch_score": 0.76
+    },
+    {
+      "clutch_rank": 16,
+      "batter": "R Dravid",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 1882.0,
+      "low_sr": 110.41,
+      "high_sr": 150.42,
+      "sr_diff": 40.0,
+      "high_avg": 36.1,
+      "stability_score": 79.72,
+      "clutch_score": 0.75
+    },
+    {
+      "clutch_rank": 17,
+      "batter": "SO Hetmyer",
+      "archetype": "Crisis Anchors",
+      "total_balls": 1045.0,
+      "low_sr": 142.18,
+      "high_sr": 164.74,
+      "sr_diff": 22.56,
+      "high_avg": 30.11,
+      "stability_score": 46.84,
+      "clutch_score": 0.74
+    },
+    {
+      "clutch_rank": 18,
+      "batter": "F du Plessis",
+      "archetype": "Clutch Accelerators",
+      "total_balls": 3515.0,
+      "low_sr": 134.0,
+      "high_sr": 160.59,
+      "sr_diff": 26.59,
+      "high_avg": 31.58,
+      "stability_score": 50.61,
+      "clutch_score": 0.72
+    },
+    {
+      "clutch_rank": 19,
+      "batter": "JC Buttler",
+      "archetype": "Crisis Anchors",
+      "total_balls": 3103.0,
+      "low_sr": 148.81,
+      "high_sr": 163.54,
+      "sr_diff": 14.73,
+      "high_avg": 39.25,
+      "stability_score": 49.03,
+      "clutch_score": 0.7
+    },
+    {
+      "clutch_rank": 20,
+      "batter": "Y Venugopal Rao",
+      "archetype": "Steady Accumulators",
+      "total_balls": 836.0,
+      "low_sr": 97.0,
+      "high_sr": 144.17,
+      "sr_diff": 47.17,
+      "high_avg": 28.0,
+      "stability_score": 88.23,
+      "clutch_score": 0.58
+    }
+  ],
+  "top_bowlers": [
+    {
+      "clutch_rank": 1,
+      "bowler": "S Nadeem",
+      "archetype": "Pressure Containers",
+      "total_balls": 1415.0,
+      "low_econ": 7.79,
+      "high_econ": 5.72,
+      "econ_diff": -2.06,
+      "high_dot_pct": 43.42,
+      "stability_score": 82.47,
+      "clutch_score": 1.49
+    },
+    {
+      "clutch_rank": 2,
+      "bowler": "Harshit Rana",
+      "archetype": "Pressure Containers",
+      "total_balls": 649.0,
+      "low_econ": 10.06,
+      "high_econ": 7.68,
+      "econ_diff": -2.38,
+      "high_dot_pct": 45.33,
+      "stability_score": 80.19,
+      "clutch_score": 1.38
+    },
+    {
+      "clutch_rank": 3,
+      "bowler": "S Sreesanth",
+      "archetype": "Pressure Containers",
+      "total_balls": 880.0,
+      "low_econ": 8.4,
+      "high_econ": 6.98,
+      "econ_diff": -1.43,
+      "high_dot_pct": 52.5,
+      "stability_score": 79.4,
+      "clutch_score": 1.27
+    },
+    {
+      "clutch_rank": 4,
+      "bowler": "CV Varun",
+      "archetype": "Pressure Containers",
+      "total_balls": 2134.0,
+      "low_econ": 7.98,
+      "high_econ": 6.81,
+      "econ_diff": -1.17,
+      "high_dot_pct": 41.14,
+      "stability_score": 65.86,
+      "clutch_score": 1.13
+    },
+    {
+      "clutch_rank": 5,
+      "bowler": "JA Morkel",
+      "archetype": "Pressure Containers",
+      "total_balls": 1723.0,
+      "low_econ": 8.45,
+      "high_econ": 6.99,
+      "econ_diff": -1.47,
+      "high_dot_pct": 37.5,
+      "stability_score": 68.99,
+      "clutch_score": 1.12
+    },
+    {
+      "clutch_rank": 6,
+      "bowler": "IK Pathan",
+      "archetype": "Pressure Containers",
+      "total_balls": 2043.0,
+      "low_econ": 8.03,
+      "high_econ": 6.63,
+      "econ_diff": -1.39,
+      "high_dot_pct": 39.89,
+      "stability_score": 73.53,
+      "clutch_score": 1.08
+    },
+    {
+      "clutch_rank": 7,
+      "bowler": "CH Morris",
+      "archetype": "Pressure Containers",
+      "total_balls": 1720.0,
+      "low_econ": 8.31,
+      "high_econ": 6.96,
+      "econ_diff": -1.35,
+      "high_dot_pct": 37.34,
+      "stability_score": 67.72,
+      "clutch_score": 1.07
+    },
+    {
+      "clutch_rank": 8,
+      "bowler": "RD Chahar",
+      "archetype": "Pressure Containers",
+      "total_balls": 1694.0,
+      "low_econ": 8.02,
+      "high_econ": 6.63,
+      "econ_diff": -1.39,
+      "high_dot_pct": 40.68,
+      "stability_score": 69.45,
+      "clutch_score": 1.05
+    },
+    {
+      "clutch_rank": 9,
+      "bowler": "Harbhajan Singh",
+      "archetype": "Pressure Containers",
+      "total_balls": 3416.0,
+      "low_econ": 7.21,
+      "high_econ": 6.38,
+      "econ_diff": -0.83,
+      "high_dot_pct": 42.25,
+      "stability_score": 64.53,
+      "clutch_score": 1.04
+    },
+    {
+      "clutch_rank": 10,
+      "bowler": "VR Aaron",
+      "archetype": "Pressure Containers",
+      "total_balls": 994.0,
+      "low_econ": 9.34,
+      "high_econ": 7.28,
+      "econ_diff": -2.06,
+      "high_dot_pct": 44.79,
+      "stability_score": 80.42,
+      "clutch_score": 1.0
+    },
+    {
+      "clutch_rank": 11,
+      "bowler": "JJ Bumrah",
+      "archetype": "Pressure Containers",
+      "total_balls": 3631.0,
+      "low_econ": 7.48,
+      "high_econ": 6.92,
+      "econ_diff": -0.56,
+      "high_dot_pct": 40.9,
+      "stability_score": 60.39,
+      "clutch_score": 0.89
+    },
+    {
+      "clutch_rank": 12,
+      "bowler": "DE Bollinger",
+      "archetype": "Clutch Improvers",
+      "total_balls": 576.0,
+      "low_econ": 7.21,
+      "high_econ": 7.25,
+      "econ_diff": 0.05,
+      "high_dot_pct": 41.72,
+      "stability_score": 49.84,
+      "clutch_score": 0.88
+    },
+    {
+      "clutch_rank": 13,
+      "bowler": "Imran Tahir",
+      "archetype": "Pressure Containers",
+      "total_balls": 1316.0,
+      "low_econ": 7.9,
+      "high_econ": 7.2,
+      "econ_diff": -0.7,
+      "high_dot_pct": 41.06,
+      "stability_score": 60.68,
+      "clutch_score": 0.85
+    },
+    {
+      "clutch_rank": 14,
+      "bowler": "CH Gayle",
+      "archetype": "Pressure Containers",
+      "total_balls": 554.0,
+      "low_econ": 8.28,
+      "high_econ": 6.92,
+      "econ_diff": -1.36,
+      "high_dot_pct": 35.67,
+      "stability_score": 62.94,
+      "clutch_score": 0.84
+    },
+    {
+      "clutch_rank": 15,
+      "bowler": "SL Malinga",
+      "archetype": "Clutch Improvers",
+      "total_balls": 2827.0,
+      "low_econ": 7.23,
+      "high_econ": 6.94,
+      "econ_diff": -0.29,
+      "high_dot_pct": 37.09,
+      "stability_score": 50.23,
+      "clutch_score": 0.83
+    },
+    {
+      "clutch_rank": 16,
+      "bowler": "SK Trivedi",
+      "archetype": "Pressure Containers",
+      "total_balls": 1506.0,
+      "low_econ": 7.85,
+      "high_econ": 6.77,
+      "econ_diff": -1.08,
+      "high_dot_pct": 37.63,
+      "stability_score": 64.68,
+      "clutch_score": 0.8
+    },
+    {
+      "clutch_rank": 17,
+      "bowler": "Rashid Khan",
+      "archetype": "Clutch Improvers",
+      "total_balls": 3530.0,
+      "low_econ": 7.37,
+      "high_econ": 6.88,
+      "econ_diff": -0.5,
+      "high_dot_pct": 40.85,
+      "stability_score": 53.56,
+      "clutch_score": 0.8
+    },
+    {
+      "clutch_rank": 18,
+      "bowler": "M Muralitharan",
+      "archetype": "Clutch Improvers",
+      "total_balls": 1524.0,
+      "low_econ": 6.68,
+      "high_econ": 6.69,
+      "econ_diff": 0.01,
+      "high_dot_pct": 41.52,
+      "stability_score": 49.7,
+      "clutch_score": 0.78
+    },
+    {
+      "clutch_rank": 19,
+      "bowler": "Yash Dayal",
+      "archetype": "Pressure Containers",
+      "total_balls": 871.0,
+      "low_econ": 9.95,
+      "high_econ": 8.09,
+      "econ_diff": -1.86,
+      "high_dot_pct": 38.29,
+      "stability_score": 59.56,
+      "clutch_score": 0.73
+    },
+    {
+      "clutch_rank": 20,
+      "bowler": "MG Johnson",
+      "archetype": "Pressure Containers",
+      "total_balls": 1232.0,
+      "low_econ": 8.4,
+      "high_econ": 7.84,
+      "econ_diff": -0.56,
+      "high_dot_pct": 44.35,
+      "stability_score": 58.6,
+      "clutch_score": 0.73
+    }
+  ],
+  "lr_inn1": {
+    "features": [
+      "balls_bowled",
+      "balls_left",
+      "runs_so_far",
+      "wickets_lost_so_far",
+      "wickets_left",
+      "crr",
+      "venue_avg_score_prior",
+      "venue_phase_par_rr",
+      "inn1_par_gap_rr",
+      "phase_code",
+      "runs_last_6",
+      "runs_last_12",
+      "dots_last_12",
+      "wkts_last_12",
+      "consec_dot_balls",
+      "balls_since_boundary",
+      "partnership_runs",
+      "partnership_balls",
+      "batter_form_sr",
+      "batter_form_avg",
+      "bowler_form_econ",
+      "bowler_form_sr",
+      "match_importance",
+      "pressure_index"
+    ],
+    "mean": [
+      59.21626441372744,
+      60.78373558627256,
+      75.76322351061512,
+      2.3577186569512696,
+      7.64228134304873,
+      7.320582024784362,
+      161.67963283076156,
+      8.157347411104805,
+      0.8367653863204424,
+      0.94470131609738,
+      7.677560176555553,
+      14.853534742227279,
+      3.954263396999847,
+      0.5093401760713969,
+      0.5788569076956596,
+      5.423442833280883,
+      21.85370419682555,
+      16.12864024788787,
+      130.756659816386,
+      28.502465066491066,
+      7.924183844418975,
+      23.171407367243,
+      1.0195014000177525,
+      33.48465782275049
+    ],
+    "scale": [
+      34.664648076684294,
+      34.664648076684294,
+      49.8875004501788,
+      2.002413220108487,
+      2.002413220108487,
+      2.352162826591238,
+      7.206134396300994,
+      1.1859552141936658,
+      2.43993270148508,
+      0.7405211179527951,
+      4.471024907531231,
+      7.189199720126289,
+      2.1140181264612647,
+      0.6922958865288802,
+      1.063483638359837,
+      6.602494456516636,
+      24.7810478086312,
+      15.768408119655971,
+      16.256006969462856,
+      9.343682122446015,
+      0.917977254917632,
+      7.541145486381075,
+      0.08054907974721164,
+      17.933822479317943
+    ],
+    "coef": [
+      -0.7067751001242507,
+      0.7067751001242507,
+      1.7768729994043293,
+      -0.16486688569826016,
+      0.16486688569826016,
+      -0.03088925956594402,
+      -0.062115024104779065,
+      -0.058848768604944035,
+      0.0011740340683501606,
+      0.029597269201314027,
+      0.030990193804283285,
+      0.049078341670086324,
+      -0.010216623468798133,
+      -0.010510088034675479,
+      -0.023206384204307477,
+      0.03723741945688922,
+      -0.18749018850742494,
+      0.15277633614968467,
+      -0.014447151068209547,
+      0.014096566621157275,
+      -0.013940972460931882,
+      0.010010646091356545,
+      0.05677423451448376,
+      0.004457896291397156
+    ],
+    "intercept": -0.19043904123626076
+  },
+  "lr_inn2": {
+    "features": [
+      "balls_bowled",
+      "balls_left",
+      "runs_so_far",
+      "runs_left",
+      "target_runs",
+      "wickets_lost_so_far",
+      "wickets_left",
+      "crr",
+      "rrr",
+      "initial_rrr",
+      "rrr_minus_crr",
+      "venue_avg_score_prior",
+      "phase_code",
+      "runs_last_6",
+      "runs_last_12",
+      "dots_last_12",
+      "wkts_last_12",
+      "consec_dot_balls",
+      "balls_since_boundary",
+      "partnership_runs",
+      "partnership_balls",
+      "batter_form_sr",
+      "batter_form_avg",
+      "bowler_form_econ",
+      "bowler_form_sr",
+      "match_importance",
+      "pressure_index"
+    ],
+    "mean": [
+      56.05401413195584,
+      63.22085068154726,
+      72.16808043812519,
+      94.36794913877995,
+      166.5306393932588,
+      2.4252716687110203,
+      7.57472833128898,
+      7.464851765475959,
+      10.786880185524874,
+      8.382889382146493,
+      3.3220284200489147,
+      161.67878170661842,
+      0.8813209405179414,
+      7.514045574693779,
+      14.563170533662733,
+      4.056873347960541,
+      0.5260698305201873,
+      0.5967641621892438,
+      5.49321907986801,
+      21.338665929547535,
+      15.710148057287977,
+      129.39104709144695,
+      27.811937553253873,
+      7.9159769109361235,
+      23.0362650097779,
+      1.0198093568059707,
+      34.13173695212757
+    ],
+    "scale": [
+      33.41383781021065,
+      33.44925983779966,
+      46.78902347578199,
+      50.25950974737358,
+      30.269148772826018,
+      2.134602548743047,
+      2.134602548743047,
+      2.465184173075896,
+      13.452608966563067,
+      1.4885037455137167,
+      13.718092020951639,
+      7.1871758018847975,
+      0.7185671306348652,
+      4.383090695445357,
+      6.94167776736025,
+      2.0816180277125182,
+      0.7036522999270278,
+      1.0570494417177732,
+      6.723169673640877,
+      23.756097706017236,
+      15.563565867216058,
+      16.36910838673398,
+      9.079863910199547,
+      0.9150247382062818,
+      7.568210437941552,
+      0.08148346290393588,
+      19.490441877806155
+    ],
+    "coef": [
+      -0.31703502779376136,
+      0.17015958350690522,
+      0.8931264127899514,
+      -0.9076163602036189,
+      -0.13104663015826956,
+      -0.5092769064483297,
+      0.5092769064483297,
+      -0.3768551061275363,
+      -2.0999940323124346,
+      -0.11223357993943257,
+      -1.9916312898265047,
+      0.10786242230152246,
+      0.0016474188607318151,
+      -0.01527377231218997,
+      -0.011787237943743725,
+      0.059323970528163385,
+      -0.13767752037339875,
+      0.03060707080758328,
+      -0.14085288748648012,
+      0.15738805485512908,
+      -0.30618562735093824,
+      0.06724716773909248,
+      -0.02993061556858626,
+      0.04724891569534356,
+      -0.005781285482852828,
+      -0.021371502793879487,
+      -0.15670679303365512
+    ],
+    "intercept": -0.2771176585795154
+  }
+}

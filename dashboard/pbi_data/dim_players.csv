@@ -1,0 +1,805 @@
+player_id,player_name,batting_style,bowling_style,bowling_category,batter_archetype,bowler_archetype
+00ea847a,MA Agarwal,Right hand Bat,Right arm Offbreak,Spin,Clutch Accelerators,Below Min Balls
+012829ff,JW Hastings,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+0164b064,MG Neser,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+0184dc35,R Dravid,Right hand Bat,Right arm Offbreak,Spin,Clutch Accelerators,Below Min Balls
+025c4400,MJ Suthar,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+0264c10e,D Salunkhe,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+02dfebbe,Yash Raj Punja,,,Unknown,Below Min Balls,Below Min Balls
+030f3089,K Yadav,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+034b4b7d,VRV Singh,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+03806cf8,JR Hazlewood,Left hand Bat,Right arm Fast medium,Pace,Below Min Balls,Pressure Strike Bowlers
+03a83c50,V Viyaskanth,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+0404d43c,Liton Das,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+0494fa6e,Vishnu Vinod,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+04a418e8,R Parag,Right hand Bat,Legbreak,Spin,Crisis Anchors,Below Min Balls
+05c2ca46,RE van der Merwe,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+0604ef16,SB Bangar,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+063b3673,DH Yagnik,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+08548b13,PHKD Mendis,Left hand Bat,"Right arm Offbreak, Slow Left arm Orthodox",Spin,Below Min Balls,Below Min Balls
+0890552f,A Manohar,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+0994d0ae,V Shankar,Right hand Bat,Right arm Medium,Pace,Steady Accumulators,Below Min Balls
+0a3d54b9,VR Aaron,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Pressure Containers
+0a476045,S Dhawan,Left hand Bat,Right arm Offbreak,Spin,Low-Pressure Front-Runners,Below Min Balls
+0a4ebc61,T Henderson,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+0a509d6b,RK Singh,Left hand Bat,Right arm Offbreak,Spin,Clutch Accelerators,Below Min Balls
+0a67aec0,Akash Deep,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+0a8fce53,Mustafizur Rahman,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Pressure Strike Bowlers
+0aadc906,PR Shah,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+0af3426f,SS Mundhe,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+0b60eb09,KA Maharaj,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+0bacade8,Rahmanullah Gurbaz,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+0bf15e52,Harmeet Singh (2),Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+0c2730df,A Kumble,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+0c432afb,P Parameswaran,Right hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+0c94f480,UBT Chand,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+0c9652b0,HR Shokeen,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+0d232ffd,MA Khote,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+0dc00542,Shahid Afridi,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+0ebfb1ad,E Lewis,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+0ed0cdbf,H Das,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+0f12f9df,NLTC Perera,Left hand Bat,Right arm Medium fast,Pace,Below Min Balls,High-Variance / Exposed
+0f721006,JO Holder,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Pressure Strike Bowlers
+0fa5042b,L Ronchi,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+107c26fb,KT Maphaka,Left-hand bat,Left-arm fast,Pace,Below Min Balls,Below Min Balls
+10a91f35,Shoaib Akhtar,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+11061889,SR Dubey,,,Unknown,Below Min Balls,Below Min Balls
+11614d87,D Pretorius,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+119678fd,KV Sharma,Left hand Bat,Legbreak Googly,Spin,Below Min Balls,Pressure Strike Bowlers
+11df3dc8,MJ Lumb,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+12314277,Arshad Khan (2),Left hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+12b610c2,TM Head,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+12eddf28,RJ Harris,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Clutch Improvers
+133bbd61,Brijesh Sharma,,,Unknown,Below Min Balls,Below Min Balls
+1399b39c,Anmolpreet Singh,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+13c35c9e,TG Southee,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,High-Variance / Exposed
+13fc5c6d,DS Rathi,,,Unknown,Below Min Balls,Below Min Balls
+14b14cd8,DM Bravo,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+14f96089,A Zampa,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+1558d83b,GS Sandhu,Left hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+16043342,AB McDonald,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+1647bd37,Karanveer Singh,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+16605a1b,AA Kazi,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+16dfcc19,Umar Gul,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+172dff15,C Bosch,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+1763bc6c,X Thalaivan Sargunam,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+18c78b11,RE Levi,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+18e6906e,A Choudhary,Right hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+19b9f399,CJ Green,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+1a0c3177,P Awana,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Pressure Containers
+1a156c88,DJM Short,Left hand Bat,Left arm Wrist spin,Spin,Below Min Balls,Below Min Balls
+1a2676c5,SA Abbott,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+1abb78f8,SN Thakur,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Pressure Strike Bowlers
+1ac746c8,Atharva Taide,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+1b7b0fa7,Vivrant Sharma,Left hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+1be70c88,LPC Silva,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+1c17e270,RV Uthappa,Right hand Bat,Right arm Medium,Pace,Low-Pressure Front-Runners,Below Min Balls
+1c2a64cd,A Ashish Reddy,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+1c84109e,MD Choudhary,,,Unknown,Below Min Balls,Below Min Balls
+1c914163,Yuvraj Singh,Left hand Bat,Slow Left arm Orthodox,Spin,Steady Accumulators,Below Min Balls
+1cb14aa4,CJ Dala,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+1da489ff,S Kaushik,Right hand Bat,Left arm Wrist spin,Spin,Below Min Balls,Below Min Balls
+1dc12ab9,SK Raina,Left hand Bat,Right arm Offbreak,Spin,Low-Pressure Front-Runners,Clutch Improvers
+1e030637,V Puthur,,,Unknown,Below Min Balls,Below Min Balls
+1e66c162,JD Unadkat,Right hand Bat,Left arm Medium,Pace,Below Min Balls,Pressure Strike Bowlers
+1ee08e9a,JA Richardson,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+1efb8a28,AC Blizzard,Left hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+1fc6ef83,SD Hope,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+2049f3a0,SJ Srivastava,Right hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+20a941bb,M Ntini,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+21ac077a,RR Bose,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+21d4e29b,NA Saini,Right hand Bat,Right arm Fast,Pace,Below Min Balls,High-Variance / Exposed
+235c2bb6,H Klaasen,Right hand Bat,Right arm Offbreak,Spin,Crisis Anchors,Below Min Balls
+23ac69e6,RJ Quiney,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+23cca426,OF Smith,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+23eeb873,DL Chahar,Right hand Bat,Right arm Medium,Pace,Below Min Balls,High-Variance / Exposed
+244048f6,Arshdeep Singh,Left hand Bat,Left arm Medium fast,Pace,Below Min Balls,Pressure Strike Bowlers
+245c97cb,TS Mills,Right hand Bat,Left arm Fast,Pace,Below Min Balls,Below Min Balls
+2461eef2,PA Reddy,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+2498e163,JR Hopes,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+249abedf,Jalaj S Saxena,Right hand Bat,"Right arm Offbreak, Legbreak Googly",Spin,Below Min Balls,Below Min Balls
+249d60c9,AU Rashid,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+24d94623,Ankit Sharma,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+2503e881,A Nel,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+25228673,Harsh Dubey,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+25eeb281,PC Valthaty,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+25f7b7d6,T Banton,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+260fd380,AM Salvi,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+266849c1,R Goyal,Left hand Bat,Left arm Wrist spin,Spin,Below Min Balls,Below Min Balls
+26989d80,Shashank Singh,Right hand Bat,"Right arm Medium, Right arm Offbreak",Spin,Crisis Anchors,Below Min Balls
+26a85969,R Dhawan,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+26d041c4,Sikandar Raza,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+26d76ad9,Virat Singh,Left hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+26e5cabf,MK Tiwary,Right hand Bat,Legbreak Googly,Spin,Steady Accumulators,Below Min Balls
+26ff4c29,RJ Peterson,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+271f83cd,SA Yadav,Right hand Bat,"Right arm Medium, Right arm Offbreak",Spin,Crisis Anchors,Below Min Balls
+2728e7e9,P Dogra,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+272d796e,BR Dunk,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+27af6414,BJ Rohrer,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+27e71d47,K Upadhyay,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+280fff14,Sakib Hussain,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+2815fe50,AA Jhunjhunwala,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+287686fd,S Narwal,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+28c78fb3,Harpreet Singh,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+297b26da,Yashpal Singh,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+29d72eb2,AA Chavan,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+29e95537,AM Rahane,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+2a2e6343,DT Christian,Right hand Bat,Right arm Fast medium,Pace,Steady Accumulators,High-Variance / Exposed
+2a72fd4f,Harmeet Singh,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+2af1b6d2,AN Ahmed,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+2b6e6dec,AC Gilchrist,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+2bb09eb2,Mohammad Ashraful,Right hand Bat,"Right arm Offbreak, Legbreak",Spin,Below Min Balls,Below Min Balls
+2be41edb,MJ Guptill,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+2c25d4f5,D Padikkal,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+2c76b512,DJ Muthuswami,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+2cdce1be,C Sakariya,Left hand Bat,Left arm Medium fast,Pace,Below Min Balls,Below Min Balls
+2cffab74,Mukesh Kumar,Right hand Bat,Right arm Medium,Pace,Below Min Balls,High-Variance / Exposed
+2d140b79,AA Kulkarni,Right-hand bat,Right-arm medium,Pace,Below Min Balls,Below Min Balls
+2e11c706,BCJ Cutting,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+2e171977,AR Patel,Left hand Bat,Slow Left arm Orthodox,Spin,Low-Pressure Front-Runners,Clutch Improvers
+2e78f685,KR Sen,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+2e81a32d,B Kumar,Right hand Bat,Right arm Medium,Pace,Below Min Balls,High-Variance / Exposed
+2e8994e7,JP Duminy,Left hand Bat,Right arm Offbreak,Spin,Steady Accumulators,Below Min Balls
+2e9fdf9b,DAJ Bracewell,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+2ed569a0,RD Chahar,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Pressure Containers
+2eeb4370,C Madan,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+2f3817ce,TP Sudhindra,Left hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+2f49c897,Mohammed Siraj,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Pressure Strike Bowlers
+2f9d0389,LH Ferguson,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Pressure Containers
+30a2649b,CM Gautam,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+30a45b23,SPD Smith,Right hand Bat,Legbreak Googly,Spin,Steady Accumulators,Below Min Balls
+30df8c66,Simarjeet Singh,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+30e37810,Sunny Singh,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+3204c99f,G Coetzee,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+32198ae0,MC Henriques,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+3241e3fd,N Pooran,Left hand Bat,Right arm Offbreak,Spin,Crisis Anchors,Below Min Balls
+327b58d3,PVD Chameera,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+331ea488,UT Khawaja,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+3355b542,F du Plessis,Right hand Bat,Legbreak,Spin,Clutch Accelerators,Below Min Balls
+33a364a6,R Bhatia,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Clutch Improvers
+33cb3411,Younis Khan,Right hand Bat,"Right arm Medium, Legbreak",Spin,Below Min Balls,Below Min Balls
+33ffc3dd,R Sanjay Yadav,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+342d8ade,CRD Fernando,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+350bb1b1,AF Milne,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+35205dfc,DR Smith,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+3576e47e,S Badrinath,Right hand Bat,Right arm Offbreak,Spin,Low-Pressure Front-Runners,Below Min Balls
+35f173a0,MP Breetzke,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+36619795,Zeeshan Ansari,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+36d33dd0,RR Sarwan,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+372455c4,Q de Kock,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+378daa89,Aman Hakim Khan,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+38f2c66c,VS Yeligati,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+39086549,JR Philippe,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+39a2dfa8,R Tewatia,Left hand Bat,Legbreak,Spin,Crisis Anchors,Below Min Balls
+39ed0d2f,KS Sharma,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+39f01cdb,KP Pietersen,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+39f82db3,DJ Harris,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+3a02626a,AG Paunikar,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+3a60e0b5,WD Parnell,Left hand Bat,Left arm Medium fast,Pace,Below Min Balls,Pressure Containers
+3ae3f034,AUK Pathan,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+3b53243a,XC Bartlett,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+3c28853f,Sediqullah Atal,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+3c55c703,JG Bethell,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+3c6ffae8,YK Pathan,Right hand Bat,Right arm Offbreak,Spin,Crisis Anchors,Clutch Improvers
+3cea23da,N Sindhu,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+3d284ca3,PD Salt,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+3d7e087f,SK Trivedi,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Pressure Containers
+3d8feaf8,MR Marsh,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+3dba85c2,WA Mota,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+3eac9d95,JDP Oram,Left hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+3edb58fc,AD Mascarenhas,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+3fb19989,MA Starc,Left hand Bat,Left arm Fast,Pace,Below Min Balls,Pressure Strike Bowlers
+3fca55af,S Sohal,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+3ff033bb,MD Shanaka,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+402f8494,RJ Gleeson,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+40caa465,T Kohli,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+4125d931,J Suchith,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+4180d897,JE Taylor,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+41eb4a4f,R Vinay Kumar,Right hand Bat,Right arm Medium,Pace,Below Min Balls,High-Variance / Exposed
+4329fbb5,SR Watson,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Clutch Improvers
+4353bba5,YA Abdulla,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+441c72ae,P Ray Barman,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+449f4e3c,B Muzarabani,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+44a89551,KS Bharat,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+44aac2f0,Arjun Tendulkar,Left hand Bat,Left arm Medium fast,Pace,Below Min Balls,Below Min Balls
+44afbf2d,NJ Maddinson,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+45a43fe2,RD Gaikwad,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+45c2196c,DE Bollinger,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Clutch Improvers
+45eda7c8,CA Lynn,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+462411b3,JJ Bumrah,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Pressure Containers
+465aa633,N Burger,Left hand Bat,Left arm Medium fast,Pace,Below Min Balls,Below Min Balls
+4663bd23,TL Seifert,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+469ea22b,KMDN Kulasekara,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+46a9bea1,TU Deshpande,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Pressure Strike Bowlers
+470f446b,V Suryavanshi,,,Unknown,Below Min Balls,Below Min Balls
+4885bbe6,Yudhvir Singh,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+48a1d7b7,SO Hetmyer,Left hand Bat,,Unknown,Crisis Anchors,Below Min Balls
+48fd7349,MEK Hussey,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+4933f499,JP Behrendorff,Right hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+495d42a5,R Ashwin,Right hand Bat,Right arm Offbreak,Spin,Low-Pressure Front-Runners,Clutch Improvers
+4a8a2e3b,MS Dhoni,Right hand Bat,Right arm Medium,Pace,Clutch Accelerators,Below Min Balls
+4ae1755b,HC Brook,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+4b31f3a3,Yash Thakur,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+4b4d1957,PM Sarvesh Kumar,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+4b57e452,M Vijay,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+4ba44e19,M Muralitharan,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Clutch Improvers
+4bd09374,Akash Madhwal,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+4c4fa80b,SMSM Senanayake,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+4c5d73db,CR Woakes,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+4d5a1617,R Bishnoi,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+4d6d6280,Salman Butt,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+4d7f517e,AJ Hosein,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+4e04666c,YV Takawale,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+4ec07775,RN ten Doeschate,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+4f629497,SE Bond,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+5056011d,GJ Bailey,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+50758325,B Geeves,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+508a1ea7,SE Marsh,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+50c09020,Ashok Sharma,,,Unknown,Below Min Balls,Below Min Balls
+50c6bc2b,LS Livingstone,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+51a3c5ef,MJ McClenaghan,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,High-Variance / Exposed
+51ec3919,T Vijay,Right-hand bat,Right-arm offbreak,Spin,Below Min Balls,Below Min Balls
+52294a79,H Sharma,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+529eb9e0,OC McCoy,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+531f0278,K Santokie,Left hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+53f27a35,BB Samantray,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+53fe6ee4,DS Lehmann,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+541f85c9,SP Goswami,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+5451a2c1,B Chipli,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+548516a6,Ravi Singh,,,Unknown,Below Min Balls,Below Min Balls
+54e52590,Vijaykumar Vyshak,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+557153ca,KK Cooper,Right hand Bat,Right arm Medium,Pace,Below Min Balls,High-Variance / Exposed
+5574750c,JC Archer,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Clutch Improvers
+5673a3fc,NL McCullum,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+56ab442f,NM Coulter-Nile,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Clutch Improvers
+5724e517,Tanush Kotian,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+5748e866,TD Paine,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+5750bcb4,E Malinga,Left-hand bat,Right-arm fast-medium,Pace,Below Min Balls,Below Min Balls
+57ca01b3,Kumar Kushagra,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+57ee1fde,YS Chahal,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Pressure Strike Bowlers
+57efa3be,SB Styris,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+59559bc2,J Overton,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+5afd4539,MS Bisla,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+5b040b81,A Singh,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+5b16a806,A Dananjaya,Left hand Bat,"Right arm Offbreak, Legbreak",Spin,Below Min Balls,Below Min Balls
+5b615e7c,Raghu Sharma,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+5b7ab5a9,CV Varun,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Pressure Containers
+5b8c830e,KH Pandya,Left hand Bat,Slow Left arm Orthodox,Spin,Steady Accumulators,Clutch Improvers
+5bb1a1c4,I Sharma,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,High-Variance / Exposed
+5bb5a915,M Morkel,Left hand Bat,Right arm Fast,Pace,Below Min Balls,Clutch Improvers
+5bdcdb72,TM Dilshan,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+5d096f3d,RR Powar,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+5d1e7582,BKG Mendis,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+5d2eea49,Kartik Tyagi,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+5d9a1a73,R Sharma,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+5f26df4f,VS Malik,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+5f4e9e8f,RR Raje,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+5f547c8b,Rashid Khan,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Clutch Improvers
+5f5d3ad4,SS Shaikh,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+5fa06777,IK Pathan,Left hand Bat,Left arm Medium fast,Pace,Steady Accumulators,Pressure Containers
+5ffc0565,V Nigam,Right-hand bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+6042bf26,NJ Rimmington,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+60500956,RV Patel,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+605b7efa,MC Juneja,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+60aa2db3,LG Pretorius,Left-hand bat,,Unknown,Below Min Balls,Below Min Balls
+611926bc,GR Napier,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+6165bca6,A Mukund,Left hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+619aa81f,W Jaffer,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+62175638,Karim Janat,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+622cc511,U Kaul,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+626c5379,R Sathish,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+62af8546,Mohammad Nabi,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+63bff7f9,SM Harwood,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+641ac5ff,IS Sodhi,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+64775749,RP Meredith,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+64839cb3,M Pathirana,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Pressure Containers
+64a4c383,S Sriram,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+64c34cd0,Shoaib Malik,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+64d43928,Sohail Tanvir,Left hand Bat,Left arm Medium fast,Pace,Below Min Balls,Below Min Balls
+650d5e49,R Powell,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+6581d753,JM Kemp,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+65b6943c,L Wood,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+662c47a6,Y Nagar,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+663b5e34,PN Mankad,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+66b30f71,AB Dinda,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Pressure Strike Bowlers
+66cf56a5,A Mithun,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+670709ec,SB Joshi,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+67af6f81,RW Price,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+6821ac10,JJ van der Wath,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+6834d1f2,B Stanlake,Left hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+68c56d09,KA Jamieson,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+69762509,DR Martyn,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+69be866a,Anureet Singh,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+69d03465,AT Carey,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+6a26221c,AK Markram,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+6ad3a659,P Amarnath,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+6aed7e79,PV Tambe,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+6afb26d6,MD Mishra,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+6b19d823,A Mishra,Right hand Bat,Legbreak,Spin,Below Min Balls,Clutch Improvers
+6b2ff18f,SB Dubey,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+6b71e6cf,KC Sangakkara,Left hand Bat,Right arm Offbreak,Spin,Steady Accumulators,Below Min Balls
+6b8eb6e5,S Sreesanth,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Pressure Containers
+6c19c6e5,YBK Jaiswal,Left hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+6c6591ab,PP Ojha,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Clutch Improvers
+6c79c098,DA Payne,Right hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+6c882e9a,PBB Rajapaksa,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+6dbcf855,VH Zol,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+6eb146d2,Gurkeerat Singh,Right hand Bat,Right arm Offbreak,Spin,Steady Accumulators,Below Min Balls
+6ec424a9,ND Doshi,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+6ef60d3a,Kamran Khan,Left hand Bat,Left arm Medium fast,Pace,Below Min Balls,Below Min Balls
+6f49cc6e,Shivam Sharma,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+7023d182,AN Ghosh,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+7050a1e7,DB Das,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+709b0bac,SS Tiwary,Left hand Bat,,Unknown,Steady Accumulators,Below Min Balls
+70d205c9,AT Rayudu,Right hand Bat,Right arm Offbreak,Spin,Steady Accumulators,Below Min Balls
+710dd98c,MN van Wyk,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+7210d461,Yash Dayal,Right hand Bat,Left arm Medium fast,Pace,Below Min Balls,Pressure Containers
+725529bc,SC Ganguly,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+72861603,GC Smith,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+73ad96ed,DJ Hooda,Right hand Bat,Right arm Offbreak,Spin,Low-Pressure Front-Runners,Below Min Balls
+73c18486,KR Mayers,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+740742ef,RG Sharma,Right hand Bat,Right arm Offbreak,Spin,Clutch Accelerators,Below Min Balls
+75224f22,KMA Paul,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+752f7486,Ishan Kishan,Left hand Bat,,Unknown,Crisis Anchors,Below Min Balls
+756389bd,S Vidyut,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+759ac88f,MM Sharma,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Pressure Strike Bowlers
+75de770f,T Taibu,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+76388dc8,S Badree,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+765a4731,Mukesh Choudhary,Left hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+77255a9e,RA Tripathi,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+77b1aa15,Harshit Rana,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Pressure Containers
+78eb4223,KAJ Roach,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+798934ea,C Ganapathy,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+798cc28e,KM Asif,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+7a8bd078,S Gopal,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+7b44eb3e,Shivang Kumar,,,Unknown,Below Min Balls,Below Min Balls
+7b679de5,Kartik Sharma,,,Unknown,Below Min Balls,Below Min Balls
+7bb62642,Anirudh Singh,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+7bf96684,OA Shah,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+7c390b03,RA Shaikh,Left hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+7c3b3b78,VG Arora,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,High-Variance / Exposed
+7c3c0337,Auqib Nabi,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+7c503806,J Botha,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+7c7d63a2,AJ Tye,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+7ca5e05d,RS Bopara,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+7d3720ba,RR Bhatkal,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+7d3937ed,DJ Thornely,Right hand Bat,"Right arm Medium, Right arm Offbreak",Spin,Below Min Balls,Below Min Balls
+7d415ea5,RT Ponting,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+7d92277a,Mujeeb Ur Rahman,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+7daedf2f,KB Arun Karthik,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+7dc35884,Shakib Al Hasan,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Clutch Improvers
+7dcb9bc9,M Shahrukh Khan,Right hand Bat,Right arm Offbreak,Spin,Crisis Anchors,Below Min Balls
+7eae4418,Misbah-ul-Haq,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+7f048519,DJ Willey,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+800d2d97,JM Sharma,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+808f425a,JP Faulkner,Right hand Bat,Left arm Fast medium,Pace,Steady Accumulators,Pressure Strike Bowlers
+80b2fb19,Prince Yadav,Right-hand bat,Right-arm fast,Pace,Below Min Balls,Below Min Balls
+81049310,J Yadav,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+81c08fa3,Umran Malik,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+81c36ee9,M Jansen,Right hand Bat,Left arm Fast,Pace,Below Min Balls,Below Min Balls
+8291f939,AL Menaria,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+82c10dac,Abhinandan Singh,,,Unknown,Below Min Balls,Below Min Balls
+8361e524,SSB Magala,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+83c3e8e3,SH Johnson,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+844e79d1,D Brevis,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+84d9c311,Ashutosh Sharma,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+855a210c,AP Tare,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+85aae393,Iqbal Abdulla,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+85b3fab2,T Stubbs,Right hand Bat,Right arm Offbreak,Spin,Clutch Accelerators,Below Min Balls
+85e0cf10,M Prasidh Krishna,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Pressure Containers
+85ec8e33,SS Iyer,Right hand Bat,"Right arm Offbreak, Legbreak Googly",Spin,Crisis Anchors,Below Min Balls
+864c199e,AC Voges,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+86ae8ef2,MB Parmar,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+86dc8f2e,JH Kallis,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Clutch Improvers
+871e9faf,Basil Thampi,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+872b03f7,A Badoni,Right hand Bat,Right arm Offbreak,Spin,Steady Accumulators,Below Min Balls
+87e562a9,DJ Bravo,Right hand Bat,Right arm Medium,Pace,Steady Accumulators,Pressure Strike Bowlers
+881a9bdd,S Chanderpaul,Left hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+888e32bf,Abdur Razzak,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+88fccd6c,SM Pollock,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+890946a0,NV Ojha,Right hand Bat,,Unknown,Low-Pressure Front-Runners,Below Min Balls
+890de8cb,Gagandeep Singh,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+896d78ad,AD Mathews,Right hand Bat,Right arm Medium,Pace,Steady Accumulators,Below Min Balls
+8998a68f,Sumit Kumar,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+89f64c19,LMP Simmons,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+8a668774,Shoaib Ahmed,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+8abdf100,CJ Anderson,Left hand Bat,Left arm Medium fast,Pace,Below Min Balls,Below Min Balls
+8ac93ca2,P Chopra,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+8b3e9c7c,PP Shaw,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+8b5b6769,Harbhajan Singh,Right hand Bat,Right arm Offbreak,Spin,Steady Accumulators,Pressure Containers
+8b9704ae,L Ablish,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+8ba8195d,V Sehwag,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+8cf9814c,Mohammed Shami,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Pressure Strike Bowlers
+8d2c70ad,Kuldeep Yadav,Left hand Bat,Left arm Wrist spin,Spin,Below Min Balls,Pressure Containers
+8d92a2c3,MA Wood,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+8db7f47f,RJW Topley,Right hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+8dc152d1,Duan Jansen,Right hand Bat,Left arm Fast,Pace,Below Min Balls,Below Min Balls
+8e514b4c,Abdul Samad,Right hand Bat,Legbreak,Spin,Crisis Anchors,Below Min Balls
+8ee36b18,P Nissanka,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+8f6dd463,Azmatullah Omarzai,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+8fd1a8f5,DW Steyn,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Clutch Improvers
+9061a703,J Little,Right hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+90de905a,K Gowtham,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+90edaaa9,S Rana,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+9170ff49,Parvez Rasool,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+919a3be2,RR Pant,Left hand Bat,,Unknown,Crisis Anchors,Below Min Balls
+91a4a398,Z Khan,Right hand Bat,Left arm Fast medium,Pace,Below Min Balls,Clutch Improvers
+91b9300b,UA Birla,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+91ffa6c6,JD Ryder,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+9219eff0,JDS Neesham,Left hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+92500ad5,SS Mishra,,,Unknown,Below Min Balls,Below Min Balls
+926c7443,SU Parakh,,,Unknown,Below Min Balls,Below Min Balls
+92aeac25,AD Hales,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+9385de2e,SS Prabhudessai,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+93a17209,VY Mahesh,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+93b4fc78,MK Pandey,Right hand Bat,Right arm Medium,Pace,Clutch Accelerators,Below Min Balls
+9418198b,P Simran Singh,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+94253925,GH Vihari,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+943fd425,I Malhotra,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+9440ef41,Suyash Sharma,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Pressure Containers
+944533a5,KK Nair,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+94bc776b,D Kalyankrishna,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+94d7f855,C de Grandhomme,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+94eac556,CJ McKay,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+957532de,S Aravind,Left hand Bat,Left arm Medium fast,Pace,Below Min Balls,Pressure Containers
+95a2ea61,S Anirudha,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+9601c534,SD Lad,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+96fd40ae,A Nehra,Right hand Bat,Left arm Medium fast,Pace,Below Min Balls,Clutch Improvers
+970ddd24,Suryansh Shedge,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+97290faf,S Joseph,Left-hand bat,Right-arm fast,Pace,Below Min Balls,Below Min Balls
+983f2f61,Swapnil Singh,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+9868bc75,BMAJ Mendis,Left hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+989889ff,JP Inglis,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+98ae73b1,PP Chawla,Left hand Bat,Legbreak,Spin,Below Min Balls,Clutch Improvers
+99258814,Gurnoor Brar,Left hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+9948e262,HE van der Dussen,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+99b202b3,A Chandila,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+99b75528,JC Buttler,Right hand Bat,,Unknown,Crisis Anchors,Below Min Balls
+99d63244,KM Jadhav,Right hand Bat,Right arm Offbreak,Spin,Steady Accumulators,Below Min Balls
+99ed60f8,JPR Scantlebury-Searles,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+9a0146b3,P Sahu,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+9a158001,Azhar Mahmood,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+9a46c4e5,GD Phillips,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+9a5f2863,Mohit Rathee,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+9a963804,LE Plunkett,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+9ab63e7b,Mohammad Hafeez,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+9b4935c8,CJ Ferguson,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+9b6e1b3f,J Fraser-McGurk,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+9ca68676,AM Ghazanfar,Right-hand bat,Right-arm offbreak,Spin,Below Min Balls,Below Min Balls
+9caf69a1,WG Jacks,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+9d430b40,SP Narine,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Clutch Improvers
+9d704f6f,SZ Mulani,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+9d80c5e1,S Nadeem,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Pressure Containers
+9e6032fa,DV Malewar,,,Unknown,Below Min Balls,Below Min Balls
+9e7225b0,Saurav Chauhan,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+9eb1455b,NT Ellis,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+9f77963a,Gulbadin Naib,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+9f961c14,Joginder Sharma,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+9fc0ef64,PJ Sangwan,Right hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+9ff100a6,RS Gavaskar,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+a03bba42,T Shamsi,Right hand Bat,Left arm Wrist spin,Spin,Below Min Balls,Below Min Balls
+a12e1d51,SL Malinga,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Clutch Improvers
+a1d053dd,SS Cottrell,Right hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+a1d95bd8,LB Williams,Left hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+a1f1829d,K Goel,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+a24be938,VR Iyer,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+a2870fb7,Niraj Patel,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+a2f46292,KK Ahmed,Right hand Bat,Left arm Medium,Pace,Below Min Balls,Pressure Strike Bowlers
+a316d663,GC Viljoen,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+a343262c,JE Root,Right hand Bat,"Right arm Offbreak, Legbreak",Spin,Below Min Balls,Below Min Balls
+a386e91b,PD Collingwood,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+a3b0600d,Aniket Verma,Right-hand bat,Right-arm medium-fast,Pace,Below Min Balls,Below Min Balls
+a3ecf01f,RS Sodhi,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+a457cfb5,Mayank Dagar,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+a45a5e8d,AM Nayar,Left hand Bat,Right arm Medium,Pace,Steady Accumulators,Below Min Balls
+a4cc73aa,SV Samson,Right hand Bat,,Unknown,Clutch Accelerators,Below Min Balls
+a4e37e47,S Dube,Left hand Bat,Right arm Medium,Pace,Crisis Anchors,Below Min Balls
+a757b0d8,KA Pollard,Right hand Bat,Right arm Medium,Pace,Crisis Anchors,Pressure Strike Bowlers
+a76d10ba,TM Srivastava,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+a7c226e1,FH Edwards,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+a818c1be,TA Boult,Right hand Bat,Left arm Fast medium,Pace,Below Min Balls,Pressure Strike Bowlers
+a84468fe,DJ Jacobs,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+a90e53ec,MW Short,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+a97c8ec2,PWH de Silva,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+a9da7784,KJ Abbott,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+a9fd84fb,M Markande,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+aa5d8c9e,A Tomar,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+aa8d28ae,D Wiese,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+aaa1b522,TL Suman,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+aad0c365,Nithish Kumar Reddy,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+ab89348d,MF Maharoof,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+abb83e27,JM Bairstow,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+abfeb126,M Kartik,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Clutch Improvers
+ac5ae4af,I Udana,Right hand Bat,Left arm Medium fast,Pace,Below Min Balls,Below Min Balls
+acc1aeda,SP Jackson,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+acd4f5dc,DP Vijaykumar,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+acdc62f5,A Nortje,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Pressure Strike Bowlers
+acee4cc4,Imran Tahir,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Pressure Containers
+ad3b6e95,Abishek Porel,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+ad427b5c,Lalit Yadav,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+ad9c32a2,DJ Malan,Left hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+ada15e88,PSP Handscomb,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+addbde6c,N Saini,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+addfb70e,SW Tait,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+ade90de7,S Midhun,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+ae091d39,SA Asnodkar,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+ae78bc32,MS Gony,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+aedc3b7c,NS Naik,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+af2c687b,C Munro,Left hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+af7dadf7,B Akhil,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+afa7e784,MS Wade,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+afe3355a,AR Bawne,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+b0482a1d,Tilak Varma,Left hand Bat,Right arm Offbreak,Spin,Clutch Accelerators,Below Min Balls
+b0946605,AS Joseph,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+b0c772ee,BJ Haddin,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+b0f2baf4,Sanvir Singh,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+b1451597,LR Shukla,Right hand Bat,Right arm Medium,Pace,Low-Pressure Front-Runners,Below Min Balls
+b17e2f24,KL Rahul,Right hand Bat,,Unknown,Crisis Anchors,Below Min Balls
+b1ad996b,MP Yadav,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+b2570b38,RV Gomez,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+b274dbbd,ER Dwivedi,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+b2a79f17,B Laughlin,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+b2ae53f5,T Thushara,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+b2b23612,RG More,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+b2b4f545,A Mhatre,,,Unknown,Below Min Balls,Below Min Balls
+b2b50355,L Balaji,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,High-Variance / Exposed
+b410bd3d,S Lamichhane,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+b483905d,Akash Singh,Right hand Bat,Left arm Medium fast,Pace,Below Min Balls,Below Min Balls
+b4b99816,Shubman Gill,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+b4f5c2d9,KL Nagarkoti,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+b51f72a5,SS Agarwal,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+b52ffbbd,FA Allen,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+b552a935,AC Thomas,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+b56dc5f7,BE Hendricks,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+b5797845,Priyansh Arya,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+b57f8a9a,BJ Hodge,Right hand Bat,Right arm Offbreak,Spin,Steady Accumulators,Below Min Balls
+b5da6c24,PA Patel,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+b61a3e1a,LRPL Taylor,Right hand Bat,Right arm Offbreak,Spin,Low-Pressure Front-Runners,Below Min Balls
+b63ab531,LA Pomersbach,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+b63e358a,RK Bhui,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+b681e71e,GJ Maxwell,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+b69e69ed,AA Noffke,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+b720a5d6,DB Ravi Teja,Right hand Bat,Legbreak Googly,Spin,Steady Accumulators,Below Min Balls
+b822e99c,NB Singh,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+b8527c3d,Rasikh Salam,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Pressure Strike Bowlers
+b8a55852,BB McCullum,Right hand Bat,"Right arm Medium, Right arm Offbreak",Spin,Below Min Balls,Below Min Balls
+b8d490fd,AJ Finch,Right hand Bat,Slow Left arm Orthodox,Spin,Steady Accumulators,Below Min Balls
+b970a03f,M Klinger,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+b9be6507,AS Yadav,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+ba5e1069,R Ravindra,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+ba607b88,V Kohli,Right hand Bat,Right arm Medium,Pace,Low-Pressure Front-Runners,Below Min Balls
+ba6b2f91,RA Bawa,Left hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+bae11797,Y Gnaneswara Rao,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+bafd0398,R Minz,,,Unknown,Below Min Balls,Below Min Balls
+bb18be76,SK Warne,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Clutch Improvers
+bb345e0b,G Gambhir,Left hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+bb351c23,MM Ali,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+bb965e9a,PK Garg,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+bbd41817,AD Russell,Right hand Bat,Right arm Fast,Pace,Crisis Anchors,Pressure Strike Bowlers
+bcce309e,WPUJC Vaas,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+bcf325d2,Dhruv Jurel,Right hand Bat,,Unknown,Crisis Anchors,Below Min Balls
+bd17b45f,STR Binny,Right hand Bat,Right arm Medium,Pace,Low-Pressure Front-Runners,Below Min Balls
+bd54eef5,N Jagadeesan,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+bd77eb62,A Symonds,Right hand Bat,"Right arm Medium, Right arm Offbreak",Spin,Below Min Balls,Below Min Balls
+bdadf7da,JL Denly,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+be24ead0,Ramandeep Singh,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+be869ccf,GHS Garton,Left hand Bat,Left arm Fast,Pace,Below Min Balls,Below Min Balls
+bf74b130,FH Allen,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+bff458c6,AA Bilakhia,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+c03c6200,DJG Sammy,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+c03e2850,M Vohra,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+c03f1114,KD Karthik,Right hand Bat,Right arm Offbreak,Spin,Crisis Anchors,Below Min Balls
+c05edf8e,Harpreet Brar,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+c0c411cb,Naveen-ul-Haq,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+c15e2193,FY Fazal,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+c16d4035,SW Billings,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+c18496e1,Bipul Sharma,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+c1e53c3f,R Smaran,,,Unknown,Below Min Balls,Below Min Balls
+c24a2c5d,S Tyagi,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+c27b5a0e,PVSN Raju,,,Unknown,Below Min Balls,Below Min Balls
+c28e9f12,Tejas Baroka,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+c2dd89ea,BR Sharath,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+c33d8116,Mohsin Khan (2),Left hand Bat,Left arm Medium fast,Pace,Below Min Balls,Below Min Balls
+c38d3503,Shivam Mavi,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+c3a96caf,Mandeep Singh,Right hand Bat,Right arm Medium,Pace,Steady Accumulators,Below Min Balls
+c3c92b42,RS Hangargekar,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+c3d1402f,RP Singh,Right hand Bat,Left arm Fast medium,Pace,Below Min Balls,Clutch Improvers
+c3d35165,JA Morkel,Left hand Bat,Right arm Medium fast,Pace,Steady Accumulators,Pressure Containers
+c404f58a,DP Nannes,Right hand Bat,Left arm Fast,Pace,Below Min Balls,Clutch Improvers
+c42aaf71,M Manhas,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+c4487b84,AB de Villiers,Right hand Bat,Right arm Medium,Pace,Clutch Accelerators,Below Min Balls
+c5aef772,R Shepherd,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+c6097d68,O Thomas,Left hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+c64c2443,J Syed Mohammad,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+c654af19,R McLaren,Left hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+c695b423,PH Solanki,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+c69a7b5c,AS Raut,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+c740ea83,RM Patidar,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+c7a995d3,R Sai Kishore,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+c8179c68,SB Jakati,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Clutch Improvers
+c8f5f961,Anuj Rawat,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+c96f6ac5,PWA Mulder,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+c995d726,CA Ingram,Left hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+caa89a48,SS Sarkar,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+cad00a4d,RR Rossouw,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+caf69bf7,DR Sams,Right hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+cb9b8664,W O'Rourke,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+cbf58a86,SK Rasheed,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+cc1e8c68,UT Yadav,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Pressure Strike Bowlers
+cc61ee8f,Gurjapneet Singh,,,Unknown,Below Min Balls,Below Min Balls
+cc777ffa,Abdul Basith,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+cca50cd6,LJ Wright,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+cd8d2859,DG Nalkande,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+cdc6bdba,S Sandeep Warrier,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+ce4cc4d5,R Ninan,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+ce794613,T Natarajan,Left hand Bat,Left arm Medium,Pace,Below Min Balls,Pressure Strike Bowlers
+ce820073,Sandeep Sharma,Right hand Bat,Right arm Medium,Pace,Below Min Balls,High-Variance / Exposed
+cedc1d9a,P Suyal,Right hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+cf0ccafa,M Siddharth,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+cf59b3f0,Urvil Patel,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+cf73ad76,JEC Franklin,Left hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+cfa4bd2b,Y Prithvi Raj,Left hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+cfad138c,CK Kapugedera,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+d014d5ac,SE Rutherford,Left hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+d027ba9f,KS Williamson,Right hand Bat,Right arm Offbreak,Spin,Clutch Accelerators,Below Min Balls
+d0513f63,CL White,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+d167edd3,SM Boland,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+d18f9182,DPMD Jayawardene,Right hand Bat,Right arm Medium,Pace,Steady Accumulators,Below Min Balls
+d1a60072,N Wadhera,Left hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+d1c36f5c,JJ Roy,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+d1c94b25,CK Langeveldt,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+d2340a43,Anand Rajan,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+d2a6c0e6,EJG Morgan,Left hand Bat,Right arm Medium,Pace,Steady Accumulators,Below Min Balls
+d2a989fc,DS Kulkarni,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Pressure Strike Bowlers
+d2c2b2d5,SR Tendulkar,Right hand Bat,"Right arm Offbreak, Legbreak Googly",Spin,Below Min Balls,Below Min Balls
+d2d4bb0a,TR Birt,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+d3611425,LI Meriwala,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+d3a3e82d,AB Barath,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+d45c29b1,Ashwani Kumar,Left hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+d4d929b0,V Kaverappa,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+d4eef961,M de Lange,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Below Min Balls
+d4f9dbd4,CA Pujara,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+d5130a30,B Sai Sudharsan,Left hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+d621b427,Musheer Khan,,,Unknown,Below Min Balls,Below Min Balls
+d67d5f00,DA Miller,Left hand Bat,Right arm Offbreak,Spin,Clutch Accelerators,Below Min Balls
+d68e7f48,R Rampaul,Left hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+d7017798,A Raghuvanshi,Right-hand bat,Slow left-arm orthodox,Spin,Below Min Balls,Below Min Balls
+d718440b,V Pratap Singh,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+d7423da1,Salil Arora,,,Unknown,Below Min Balls,Below Min Balls
+d7a57f75,D du Preez,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+d7b3a420,Jaskaran Singh,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+d7c6af50,DL Vettori,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Clutch Improvers
+d84378a4,M Kaif,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+d8699ab7,ML Hayden,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+d872f52a,LA Carseldine,Left hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+d8b2f218,BB Sran,Left hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+d8d67045,Akshat Raghuwanshi,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+d9273ee7,MP Stoinis,Right hand Bat,Right arm Medium,Pace,Crisis Anchors,High-Variance / Exposed
+d92e42f5,KP Appanna,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+da934ee8,MK Lomror,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+dadbdb68,JA Duffy,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+db31895a,AS Rajpoot,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+db584dad,CH Gayle,Left hand Bat,Right arm Offbreak,Spin,Clutch Accelerators,Pressure Containers
+dbc50253,AP Dole,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+dbe50b21,HH Pandya,Right hand Bat,Right arm Medium fast,Pace,Crisis Anchors,Pressure Strike Bowlers
+dc4686e6,BA Bhatt,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+dc9dd038,Sachin Baby,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+dcce6f09,DA Warner,Left hand Bat,Legbreak,Spin,Crisis Anchors,Below Min Balls
+dce2019b,F Behardien,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+dcf81436,S Kaul,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Pressure Strike Bowlers
+dd09ff8e,B Lee,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Clutch Improvers
+dd7e9b3b,YV Dhull,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+ddb00822,P Prasanth,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+ddc0828d,A Flintoff,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+dddca1d6,SB Wagh,Left hand Bat,Left arm Medium fast,Pace,Below Min Balls,Below Min Balls
+dded65e7,IR Jaggi,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+de4b0555,R Shukla,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+de7d833e,D Madushanka,Right hand Bat,Left arm Medium fast,Pace,Below Min Balls,Below Min Balls
+de8cce37,VVS Laxman,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+de8d3876,M Rawat,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+dec8e038,J Theron,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+ded9240e,PJ Cummins,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Pressure Strike Bowlers
+dee07622,RS Ghosh,,,Unknown,Below Min Balls,Below Min Balls
+df064e1a,Ravi Bishnoi,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,High-Variance / Exposed
+df5a6881,DP Conway,Left hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+dfc4d8b5,KW Richardson,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+e0351c86,DNT Zoysa,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+e03b66ec,Mohammad Asif,Left hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+e0407c01,IC Pandey,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+e087956b,BA Stokes,Left hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+e148e6bd,PR Veer,Right-hand bat,Slow left-arm orthodox,Spin,Below Min Balls,Below Min Balls
+e186f49c,Mashrafe Mortaza,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+e1b9f3a9,BJ Dwarshuis,Left hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+e1d1b294,HH Gibbs,Right hand Bat,Right arm Bowler,Unknown,Below Min Balls,Below Min Balls
+e1d9ae9c,Shivam Singh,Right-hand bat,Right-arm offbreak,Spin,Below Min Balls,Below Min Balls
+e249fdaa,A Chopra,Right hand Bat,"Right arm Medium, Right arm Offbreak",Spin,Below Min Balls,Below Min Balls
+e2db2409,M Ashwin,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+e32d22f6,Pankaj Singh,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+e342e5fb,CR Brathwaite,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+e3851766,KS Rathore,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+e38bce7a,MG Bracewell,Left hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+e412cb64,HF Gurney,Right hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+e48a4814,Krish Bhagat,,,Unknown,Below Min Balls,Below Min Balls
+e4a0deae,MJ Santner,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+e4cdf230,AS Roy,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+e5437608,GF Linde,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+e62dd25d,K Rabada,Left hand Bat,Right arm Fast,Pace,Below Min Balls,Pressure Strike Bowlers
+e66732f8,RD Rickelton,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+e798611a,HM Amla,Right hand Bat,"Right arm Medium, Right arm Offbreak",Spin,Below Min Balls,Below Min Balls
+e84ac20c,MJ Henry,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+e86754b2,TK Curran,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+e938e1bc,P Kumar,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Clutch Improvers
+e94915e6,SM Curran,Left hand Bat,Left arm Medium fast,Pace,Steady Accumulators,High-Variance / Exposed
+e96801ea,MS Bhandage,Left hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+e9c7f0d0,Fazalhaq Farooqi,Right hand Bat,Left arm Fast medium,Pace,Below Min Balls,Below Min Balls
+ea0cdc12,BAW Mendis,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+eaa76d3c,C Green,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+eade4650,DJ Mitchell,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+ebcfef83,Himmat Singh,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+ece7b6b3,PP Hinge,,,Unknown,Below Min Balls,Below Min Balls
+ed5a5510,P Dubey,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+edb3d4f8,KC Cariappa,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+ee1b6c27,N Thushara,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+ee3dfa89,Sunny Gupta,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+ee7d0c82,GD McGrath,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+eea6b7f1,SP Fleming,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+eef2536f,Avesh Khan,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Pressure Strike Bowlers
+ef5da05c,AG Murtaza,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+efc04be7,Noor Ahmad,Right hand Bat,Left arm Wrist spin,Spin,Below Min Balls,Pressure Containers
+f088b960,SN Khan,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+f0af99a7,D Ferreira,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+f0f628c7,MM Patel,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Clutch Improvers
+f10e94c4,AD Nath,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+f12fe2a1,T Dahiya,,,Unknown,Below Min Balls,Below Min Balls
+f18ba07f,Ankit Soni,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+f19ccfad,Washington Sundar,Left hand Bat,Right arm Offbreak,Spin,Low-Pressure Front-Runners,Below Min Balls
+f1f99156,TH David,Right hand Bat,Right arm Offbreak,Spin,Crisis Anchors,Below Min Balls
+f21043a5,MDKJ Perera,Left hand Bat,,Unknown,Below Min Balls,Below Min Balls
+f233bbb4,ST Jayasuriya,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+f24c6701,M Theekshana,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Pressure Strike Bowlers
+f24ca2ba,C Nanda,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+f29185a1,Abhishek Sharma,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+f2c936d7,MJ Owen,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+f3171936,BW Hilfenhaus,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+f3cb53a1,MV Boucher,Right hand Bat,Right arm Medium,Pace,Steady Accumulators,Below Min Balls
+f48cf4da,DT Patil,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+f4cb4f53,AP Majumdar,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+f4f0fafd,B Sumanth,Right hand Bat,Right arm Medium fast,Pace,Below Min Balls,Below Min Balls
+f5180fe6,MG Johnson,Left hand Bat,Left arm Fast,Pace,Below Min Balls,Pressure Containers
+f5f18a18,S Randiv,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+f62772e5,P Negi,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+f663ef00,J Arunkumar,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+f6d8a7ab,K Kartikeya,Right hand Bat,"Slow Left arm Orthodox, Left arm Wrist spin",Spin,Below Min Balls,Below Min Balls
+f708a0bc,GB Hogg,Left hand Bat,Left arm Wrist spin,Spin,Below Min Balls,Below Min Balls
+f752db61,JL Pattinson,Left hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+f834dcfc,L Ngidi,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Pressure Containers
+f836b33d,T Kohler-Cadmore,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+f842c2cf,MJ Clarke,Right hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+f846de6a,MN Samuels,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+f89d3b11,Sameer Rizvi,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+f986ca1a,HV Patel,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Pressure Strike Bowlers
+f9e6e7ef,Shahbaz Ahmed,Left hand Bat,Slow Left arm Orthodox,Spin,Low-Pressure Front-Runners,Below Min Balls
+fa2f1dde,K Khejroliya,Left hand Bat,Left arm Medium fast,Pace,Below Min Balls,Below Min Balls
+fa463154,AB Agarkar,Right hand Bat,Right arm Fast,Pace,Below Min Balls,Pressure Strike Bowlers
+faa7365d,DR Shorey,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+facb9086,SD Chitnis,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+fb24e76c,Monu Kumar,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+fb2d1dda,N Rana,Left hand Bat,"Right arm Medium, Right arm Offbreak",Spin,Crisis Anchors,Below Min Balls
+fb5f69e4,M Tiwari,,,Unknown,Below Min Balls,Below Min Balls
+fb66ce1f,CH Morris,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Pressure Containers
+fb693839,S Ladda,Right hand Bat,Legbreak,Spin,Below Min Balls,Below Min Balls
+fcc21ace,A Kamboj,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+fd835ab3,DJ Hussey,Right hand Bat,Right arm Offbreak,Spin,Steady Accumulators,Below Min Balls
+fdcb08c2,A Uniyal,Left hand Bat,Left arm Medium,Pace,Below Min Balls,Below Min Balls
+fdedb37c,SM Katich,Left hand Bat,Left arm Wrist spin,Spin,Below Min Balls,Below Min Balls
+fdf7491e,IC Porel,Right hand Bat,Right arm Medium,Pace,Below Min Balls,Below Min Balls
+fe11caa6,WP Saha,Right hand Bat,,Unknown,Low-Pressure Front-Runners,Below Min Balls
+fe366f34,C Connolly,Left hand Bat,Slow Left arm Orthodox,Spin,Below Min Balls,Below Min Balls
+fe763256,Y Venugopal Rao,Right hand Bat,Right arm Offbreak,Spin,Steady Accumulators,Below Min Balls
+fe93fd9d,RA Jadeja,Left hand Bat,Slow Left arm Orthodox,Spin,Steady Accumulators,Clutch Improvers
+fef92afc,SC Kuggeleijn,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,Below Min Balls
+ff077124,Kamran Akmal,Right hand Bat,,Unknown,Below Min Balls,Below Min Balls
+ff1e12a0,AJ Turner,Right hand Bat,Right arm Offbreak,Spin,Below Min Balls,Below Min Balls
+ff1e68fa,B Indrajith,Right hand Bat,Legbreak Googly,Spin,Below Min Balls,Below Min Balls
+ffe699c0,CJ Jordan,Right hand Bat,Right arm Fast medium,Pace,Below Min Balls,High-Variance / Exposed
+fffa744b,Naman Dhir,Right-hand bat,Right-arm offbreak,Spin,Below Min Balls,Below Min Balls

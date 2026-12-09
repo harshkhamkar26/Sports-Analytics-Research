@@ -1,0 +1,4 @@
+model,inn1_test_logloss,inn1_test_brier,inn1_test_auc,inn2_test_logloss,inn2_test_brier,inn2_test_auc,pooled_test_logloss,pooled_test_brier,pooled_test_auc
+LogisticRegression,0.6402,0.2228,0.7137,0.3855,0.1242,0.9149,0.5179,0.1755,0.8155
+RandomForest,0.6563,0.23,0.7074,0.4211,0.135,0.9059,0.5434,0.1844,0.7964
+XGBoost,0.6553,0.2307,0.7051,0.422,0.1348,0.9094,0.5433,0.1847,0.7947

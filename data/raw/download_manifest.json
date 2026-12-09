@@ -1,0 +1,17 @@
+{
+  "download_timestamp_utc": "2026-12-08T12:51:00.347768+00:00",
+  "license": "ODC-By (Cricsheet)",
+  "files": {
+    "ipl_json.zip": {
+      "url": "https://cricsheet.org/downloads/ipl_json.zip",
+      "bytes": 5214168,
+      "sha256": "46ff2f5e41147510a55502e52ea8761b216a319974cad907d6ff2d8c2d4be495"
+    },
+    "people.csv": {
+      "url": "https://cricsheet.org/register/people.csv",
+      "bytes": 1207364,
+      "sha256": "87dba94f98bff6f18202a79f95b1558ac2e1d25b22e78c5b062db0731a0820b6"
+    }
+  },
+  "ipl_json_match_count": 1243
+}

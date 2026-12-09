@@ -1,0 +1,80 @@
+{
+  "phase_inn": [
+    {
+      "innings": 1,
+      "phase": "Powerplay (1-6)",
+      "run_rate": 7.945,
+      "economy_rate": 7.774,
+      "wickets_per_over": 0.233,
+      "dot_pct": 46.634,
+      "boundary_pct": 19.89
+    },
+    {
+      "innings": 1,
+      "phase": "Middle (7-15)",
+      "run_rate": 7.932,
+      "economy_rate": 7.815,
+      "wickets_per_over": 0.252,
+      "dot_pct": 31.493,
+      "boundary_pct": 14.12
+    },
+    {
+      "innings": 1,
+      "phase": "Death (16-20)",
+      "run_rate": 10.336,
+      "economy_rate": 10.145,
+      "wickets_per_over": 0.513,
+      "dot_pct": 27.166,
+      "boundary_pct": 21.501
+    },
+    {
+      "innings": 2,
+      "phase": "Powerplay (1-6)",
+      "run_rate": 8.233,
+      "economy_rate": 8.06,
+      "wickets_per_over": 0.249,
+      "dot_pct": 45.937,
+      "boundary_pct": 20.902
+    },
+    {
+      "innings": 2,
+      "phase": "Middle (7-15)",
+      "run_rate": 7.97,
+      "economy_rate": 7.842,
+      "wickets_per_over": 0.269,
+      "dot_pct": 32.041,
+      "boundary_pct": 14.411
+    },
+    {
+      "innings": 2,
+      "phase": "Death (16-20)",
+      "run_rate": 9.702,
+      "economy_rate": 9.536,
+      "wickets_per_over": 0.497,
+      "dot_pct": 30.111,
+      "boundary_pct": 19.793
+    }
+  ],
+  "highest_scoring_season": {
+    "season": 2026.0,
+    "avg_1st_inn_score": 195.7,
+    "run_rate": 9.88
+  },
+  "lowest_scoring_season": {
+    "season": 2009.0,
+    "avg_1st_inn_score": 150.34,
+    "run_rate": 7.48
+  },
+  "top_venue_scoring": {
+    "venue": "Narendra Modi Stadium, Ahmedabad",
+    "avg_1st_inn_score": 179.82,
+    "chase_win_pct": 49.02,
+    "total_matches": 53
+  },
+  "lowest_venue_scoring": {
+    "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+    "avg_1st_inn_score": 158.97,
+    "chase_win_pct": 60.0,
+    "total_matches": 37
+  }
+}

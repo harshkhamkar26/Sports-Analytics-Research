@@ -1,0 +1,71 @@
+{
+  "total_matches": 1243,
+  "seasons": [
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "season_count": 19,
+  "regular_deliveries": 295557,
+  "super_over_deliveries": 175,
+  "unique_standardized_teams": [
+    "Chennai Super Kings",
+    "Deccan Chargers",
+    "Delhi Capitals",
+    "Gujarat Lions",
+    "Gujarat Titans",
+    "Kochi Tuskers Kerala",
+    "Kolkata Knight Riders",
+    "Lucknow Super Giants",
+    "Mumbai Indians",
+    "Pune Warriors",
+    "Punjab Kings",
+    "Rajasthan Royals",
+    "Rising Pune Supergiant",
+    "Royal Challengers Bengaluru",
+    "Sunrisers Hyderabad"
+  ],
+  "unique_standardized_venues": 36,
+  "dls_matches": 23,
+  "super_over_matches": 16,
+  "tie_matches": 16,
+  "no_result_matches": 9,
+  "wides_deliveries": 9871,
+  "noball_deliveries": 1221,
+  "negative_runs_count": 0,
+  "null_batter_ids": 0,
+  "null_bowler_ids": 0,
+  "duplicate_ball_keys": 0,
+  "max_legal_balls_in_over": 7,
+  "player_ids_with_multiple_raw_names_merged": 3,
+  "sample_merged_player_aliases": {
+    "21d4e29b": [
+      "NA Saini",
+      "Navdeep Saini"
+    ],
+    "12314277": [
+      "Arshad Khan",
+      "Arshad Khan (2)"
+    ],
+    "d7423da1": [
+      "S Arora",
+      "Salil Arora"
+    ]
+  }
+}

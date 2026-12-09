@@ -1,0 +1,6 @@
+scheme,eligible_batters,batter_spearman_rho,batter_kendall_tau,batter_top10_overlap,eligible_bowlers,bowler_spearman_rho,bowler_kendall_tau,bowler_top10_overlap
+Baseline,53,1.0,1.0,10,67,1.0,1.0,10
+Pace_RRR_Heavy,53,0.9586,0.8491,9,67,0.9444,0.8064,7
+Wicket_Heavy,53,0.9374,0.8041,8,67,0.9665,0.8399,8
+Momentum_Heavy,53,0.8777,0.7034,8,67,0.9303,0.7817,6
+Crunch_Stage_Heavy,53,0.9177,0.7678,7,67,0.9582,0.8263,8

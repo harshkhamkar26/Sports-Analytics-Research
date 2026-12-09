@@ -1,0 +1,25 @@
+{
+  "name": "IPL Pressure Analytics Theme",
+  "dataColors": [
+    "#1E3A8A",
+    "#DC2626",
+    "#059669",
+    "#D97706",
+    "#7C3AED",
+    "#0891B2",
+    "#DB2777",
+    "#4B5563"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#1E3A8A",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 8 }],
+        "title": [{ "fontFamily": "Segoe UI Semibold", "fontSize": 13, "fontColor": { "solid": { "color": "#0F172A" } } }]
+      }
+    }
+  }
+}

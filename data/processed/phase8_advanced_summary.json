@@ -1,0 +1,332 @@
+{
+  "8a_clustering": {
+    "batter_silhouette": {
+      "3": 0.2344,
+      "4": 0.2738,
+      "5": 0.2806
+    },
+    "bowler_silhouette": {
+      "3": 0.2192,
+      "4": 0.2227,
+      "5": 0.2198
+    },
+    "batter_profiles": [
+      {
+        "archetype": "Clutch Accelerators",
+        "low_sr": 131.99,
+        "high_sr": 167.98,
+        "sr_diff": 35.99,
+        "high_avg": 45.24,
+        "high_dot_pct": 29.12,
+        "high_boundary_pct": 23.52,
+        "stability_score": 66.1,
+        "total_balls": 2683.57,
+        "count": 14,
+        "role": "Batter"
+      },
+      {
+        "archetype": "Crisis Anchors",
+        "low_sr": 147.71,
+        "high_sr": 155.17,
+        "sr_diff": 7.46,
+        "high_avg": 28.2,
+        "high_dot_pct": 33.63,
+        "high_boundary_pct": 20.81,
+        "stability_score": 38.17,
+        "total_balls": 1974.64,
+        "count": 25,
+        "role": "Batter"
+      },
+      {
+        "archetype": "Low-Pressure Front-Runners",
+        "low_sr": 127.67,
+        "high_sr": 123.31,
+        "sr_diff": -4.35,
+        "high_avg": 18.06,
+        "high_dot_pct": 38.15,
+        "high_boundary_pct": 14.48,
+        "stability_score": 22.76,
+        "total_balls": 2090.4,
+        "count": 15,
+        "role": "Batter"
+      },
+      {
+        "archetype": "Steady Accumulators",
+        "low_sr": 120.65,
+        "high_sr": 138.92,
+        "sr_diff": 18.27,
+        "high_avg": 25.36,
+        "high_dot_pct": 32.5,
+        "high_boundary_pct": 16.77,
+        "stability_score": 51.55,
+        "total_balls": 1159.71,
+        "count": 31,
+        "role": "Batter"
+      }
+    ],
+    "bowler_profiles": [
+      {
+        "archetype": "Clutch Improvers",
+        "low_econ": 7.45,
+        "high_econ": 7.54,
+        "econ_diff": 0.1,
+        "high_dot_pct": 36.87,
+        "high_wkt_rate": 6.28,
+        "stability_score": 45.07,
+        "total_balls": 2028.76,
+        "count": 34,
+        "role": "Bowler"
+      },
+      {
+        "archetype": "High-Variance / Exposed",
+        "low_econ": 8.49,
+        "high_econ": 9.88,
+        "econ_diff": 1.39,
+        "high_dot_pct": 30.82,
+        "high_wkt_rate": 5.98,
+        "stability_score": 28.84,
+        "total_balls": 1529.28,
+        "count": 18,
+        "role": "Bowler"
+      },
+      {
+        "archetype": "Pressure Containers",
+        "low_econ": 8.47,
+        "high_econ": 7.32,
+        "econ_diff": -1.15,
+        "high_dot_pct": 40.72,
+        "high_wkt_rate": 6.54,
+        "stability_score": 64.9,
+        "total_balls": 1397.96,
+        "count": 26,
+        "role": "Bowler"
+      },
+      {
+        "archetype": "Pressure Strike Bowlers",
+        "low_econ": 8.86,
+        "high_econ": 8.8,
+        "econ_diff": -0.05,
+        "high_dot_pct": 34.27,
+        "high_wkt_rate": 7.62,
+        "stability_score": 46.05,
+        "total_balls": 1843.88,
+        "count": 33,
+        "role": "Bowler"
+      }
+    ]
+  },
+  "8b_matchups": {
+    "source": "mavaali/cricket-mcp player_meta.csv (compiled from ESPNCricinfo via cricketdata, matched by cricsheet_id)",
+    "legal_ball_coverage_pct": 99.26,
+    "league_summary": [
+      {
+        "bowling_category": "Pace",
+        "regime": "High/Extreme",
+        "balls": 37546,
+        "runs": 51590,
+        "outs": 2810,
+        "dots": 13969,
+        "boundaries": 6701,
+        "strike_rate": 137.4,
+        "batting_avg": 18.36,
+        "dot_pct": 37.21,
+        "boundary_pct": 17.85
+      },
+      {
+        "bowling_category": "Pace",
+        "regime": "Low/Medium",
+        "balls": 144632,
+        "runs": 198030,
+        "outs": 6632,
+        "dots": 57006,
+        "boundaries": 28560,
+        "strike_rate": 136.92,
+        "batting_avg": 29.86,
+        "dot_pct": 39.41,
+        "boundary_pct": 19.75
+      },
+      {
+        "bowling_category": "Spin",
+        "regime": "High/Extreme",
+        "balls": 15794,
+        "runs": 19151,
+        "outs": 967,
+        "dots": 6074,
+        "boundaries": 2099,
+        "strike_rate": 121.25,
+        "batting_avg": 19.8,
+        "dot_pct": 38.46,
+        "boundary_pct": 13.29
+      },
+      {
+        "bowling_category": "Spin",
+        "regime": "Low/Medium",
+        "balls": 85593,
+        "runs": 109132,
+        "outs": 3596,
+        "dots": 29118,
+        "boundaries": 12356,
+        "strike_rate": 127.5,
+        "batting_avg": 30.35,
+        "dot_pct": 34.02,
+        "boundary_pct": 14.44
+      }
+    ],
+    "top_hp_vs_pace": [
+      {
+        "batter": "AB de Villiers",
+        "pace_balls": 255.0,
+        "pace_sr": 204.31,
+        "spin_balls": 112.0,
+        "spin_sr": 150.0
+      },
+      {
+        "batter": "Tilak Varma",
+        "pace_balls": 150.0,
+        "pace_sr": 198.0,
+        "spin_balls": 78.0,
+        "spin_sr": 175.64
+      },
+      {
+        "batter": "AD Russell",
+        "pace_balls": 409.0,
+        "pace_sr": 186.06,
+        "spin_balls": 187.0,
+        "spin_sr": 159.89
+      },
+      {
+        "batter": "SO Hetmyer",
+        "pace_balls": 205.0,
+        "pace_sr": 183.41,
+        "spin_balls": 124.0,
+        "spin_sr": 133.87
+      },
+      {
+        "batter": "RK Singh",
+        "pace_balls": 199.0,
+        "pace_sr": 178.89,
+        "spin_balls": 81.0,
+        "spin_sr": 130.86
+      }
+    ],
+    "top_hp_vs_spin": [
+      {
+        "batter": "Tilak Varma",
+        "spin_balls": 78.0,
+        "spin_sr": 175.64,
+        "pace_balls": 150.0,
+        "pace_sr": 198.0
+      },
+      {
+        "batter": "Yuvraj Singh",
+        "spin_balls": 120.0,
+        "spin_sr": 169.17,
+        "pace_balls": 180.0,
+        "pace_sr": 127.78
+      },
+      {
+        "batter": "N Rana",
+        "spin_balls": 80.0,
+        "spin_sr": 160.0,
+        "pace_balls": 173.0,
+        "pace_sr": 148.55
+      },
+      {
+        "batter": "AD Russell",
+        "spin_balls": 187.0,
+        "spin_sr": 159.89,
+        "pace_balls": 409.0,
+        "pace_sr": 186.06
+      },
+      {
+        "batter": "YK Pathan",
+        "spin_balls": 132.0,
+        "spin_sr": 159.85,
+        "pace_balls": 316.0,
+        "pace_sr": 156.33
+      }
+    ]
+  },
+  "8c_momentum": {
+    "table": [
+      {
+        "dot_streak_bin": "0",
+        "balls": 187506,
+        "wickets": 9814,
+        "next_dot_pct": 33.397,
+        "raw_wicket_pct": 5.234,
+        "matched_wicket_pct": 5.163
+      },
+      {
+        "dot_streak_bin": "1",
+        "balls": 59974,
+        "wickets": 3053,
+        "next_dot_pct": 37.446,
+        "raw_wicket_pct": 5.091,
+        "matched_wicket_pct": 5.167
+      },
+      {
+        "dot_streak_bin": "2",
+        "balls": 21580,
+        "wickets": 1039,
+        "next_dot_pct": 41.325,
+        "raw_wicket_pct": 4.815,
+        "matched_wicket_pct": 4.975
+      },
+      {
+        "dot_streak_bin": "3",
+        "balls": 8554,
+        "wickets": 384,
+        "next_dot_pct": 45.184,
+        "raw_wicket_pct": 4.489,
+        "matched_wicket_pct": 4.606
+      },
+      {
+        "dot_streak_bin": "4+",
+        "balls": 6851,
+        "wickets": 316,
+        "next_dot_pct": 48.533,
+        "raw_wicket_pct": 4.612,
+        "matched_wicket_pct": 4.574
+      }
+    ],
+    "adjusted_log_odds_per_dot": -0.0282,
+    "adjusted_odds_ratio_per_dot": 0.9722
+  },
+  "8d_turning_points": {
+    "showcase_matches": [
+      {
+        "match_id": 1527688,
+        "date": "2026-04-09",
+        "teams": "Kolkata Knight Riders vs Lucknow Super Giants",
+        "total_wp_swing": 7.01,
+        "max_single_ball_swing": 0.852
+      },
+      {
+        "match_id": 1254114,
+        "date": "2021-10-10",
+        "stage": "Qualifier 1",
+        "teams": "Delhi Capitals vs Chennai Super Kings",
+        "total_wp_swing": 5.62,
+        "max_single_ball_swing": 0.31
+      }
+    ]
+  },
+  "8e_bbl_cross_league": {
+    "bbl_matches": 662,
+    "bbl_deliveries": 153205,
+    "bbl_inn1_model_used": "XGBoost",
+    "bbl_inn2_model_used": "LogisticRegression",
+    "bbl_inn1_logloss": 0.6348,
+    "bbl_inn1_auc": 0.6882,
+    "bbl_inn2_logloss": 0.4089,
+    "bbl_inn2_auc": 0.8957,
+    "bbl_pooled_logloss": 0.527,
+    "bbl_pooled_brier": 0.1797,
+    "bbl_pooled_auc": 0.8044,
+    "ipl_overall_rr": 8.47,
+    "bbl_overall_rr": 8.14,
+    "ipl_mean_pi": 33.4,
+    "bbl_mean_pi": 33.49
+  }
+}

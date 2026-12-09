@@ -1,0 +1,15 @@
+{
+  "rows": 295557,
+  "columns": 91,
+  "innings1_rows": 153254,
+  "innings2_rows": 142303,
+  "leakage_checks_passed": true,
+  "feature_summary": {
+    "venue_avg_score_prior_mean": 163.04,
+    "crr_mean": 7.709,
+    "rrr_inn2_median": 9.149,
+    "consec_dot_balls_max": 15,
+    "batter_form_sr_mean": 133.19,
+    "bowler_form_econ_mean": 8.112
+  }
+}
