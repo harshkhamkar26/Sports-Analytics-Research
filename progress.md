@@ -24,4 +24,4 @@
 | 9 | Power BI Dashboard | Done | `dashboard/pbi_data/*.csv`, `dax_measures.dax`, `POWER_BI_BUILD_GUIDE.md` | Star schema + DAX + 7-page guide with 5 global slicers |
 | 10 | Streamlit App | Done | `app/streamlit_app.py` | Live Pressure & Win Prob simulator + explorer verified |
 | 11 | Documentation | Done | `README.md`, `notebooks/*.ipynb`, `reports/project_report.md`, `research_paper_draft.md`, `presentation_outline.md`, `viva_questions_answers.md` | Executed notebook & full academic deliverables |
-| 12 | Vercel & GitHub | In Progress | `web/index.html`, `web/data/showcase_data.json`, `web/figures/` | Pushing to GitHub & deploying Vercel showcase |
+| 12 | Vercel & GitHub | Done | `web/index.html`, `web/data/showcase_data.json`, `web/figures/` | Pushed to `https://github.com/harshkhamkar26/Sports-Analytics-Research` and deployed to `https://ipl-pressure-analytics-sports8.vercel.app` |
